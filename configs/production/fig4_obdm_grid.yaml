@@ -1,0 +1,44 @@
+kind: obdm
+name_template: fig4_obdm_x{density}_N{n}
+
+# Gas-side densities for the condensate fraction.  After the energy workflow
+# locates your transition, add extra generated OBDM jobs around your own
+# transition estimate if needed.
+densities: [16, 32, 64, 96, 128, 196, 256]
+n_particles: [64, 144, 256]
+
+base:
+  trial:
+    match_distance_fraction: 0.25
+  vmc:
+    steps: 4000
+    burn_in: 1000
+    thin: 20
+    seed: 4001
+  dmc:
+    walkers: 2048
+    steps: 100000
+    equilibration: 20000
+    block_size: 200
+    seed: 4002
+    pre_vmc_steps: 200
+    sample_stride: 500
+    max_snapshots: 96
+    max_log_weight: 35.0
+  obdm:
+    n_radii: 18
+    n_directions: 12
+    particles_per_sample: 6
+    max_samples: 1200
+    plateau_min_radius_fraction: 0.7
+    seed: 4003
+    vmc:
+      steps: 50000
+      burn_in: 5000
+      thin: 50
+      seed: 4004
+
+time_step_rule:
+  type: inverse_n_density_3half
+  factor: 0.02
+  drift_clip_mean_spacing_fraction: 0.15

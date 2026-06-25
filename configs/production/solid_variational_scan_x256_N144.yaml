@@ -1,0 +1,22 @@
+name: solid_scan_x256_N144
+phase: solid
+density: 256.0
+lattice_shape: [12, 12]
+trial:
+  match_distance_fraction: 0.25
+  alpha: 600.0
+vmc:
+  steps: 2000
+  burn_in: 500
+  thin: 10
+  seed: 5101
+optimization:
+  match_distance_fractions: [0.18, 0.22, 0.25, 0.28, 0.32]
+  # Around the default alpha = 2/a_L^2.  Use a wider grid if the minimum lies
+  # on an edge.
+  alphas: [250, 400, 600, 850, 1200]
+  vmc:
+    steps: 12000
+    burn_in: 2000
+    thin: 20
+    seed: 5102

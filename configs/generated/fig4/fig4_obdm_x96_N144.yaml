@@ -1,0 +1,35 @@
+dmc:
+  block_size: 200
+  equilibration: 20000
+  max_log_weight: 35.0
+  max_snapshots: 96
+  pre_vmc_steps: 200
+  sample_stride: 500
+  seed: 4002
+  steps: 100000
+  walkers: 2048
+  time_step: 1.4765924857633936e-07
+  drift_clip: 0.015309310892394862
+obdm:
+  max_samples: 1200
+  n_directions: 12
+  n_radii: 18
+  particles_per_sample: 6
+  plateau_min_radius_fraction: 0.7
+  seed: 4003
+  vmc:
+    burn_in: 5000
+    seed: 4004
+    steps: 50000
+    thin: 50
+trial:
+  match_distance_fraction: 0.25
+vmc:
+  burn_in: 1000
+  seed: 4001
+  steps: 4000
+  thin: 20
+name: fig4_obdm_x96_N144
+phase: gas
+density: 96.0
+n_particles: 144

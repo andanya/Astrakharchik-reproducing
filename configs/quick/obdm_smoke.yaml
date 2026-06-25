@@ -1,0 +1,33 @@
+name: obdm_smoke_x16_N4
+phase: gas
+density: 16.0
+n_particles: 4
+trial:
+  match_distance_fraction: 0.24
+vmc:
+  steps: 60
+  burn_in: 10
+  thin: 5
+  seed: 55
+dmc:
+  walkers: 8
+  steps: 50
+  equilibration: 10
+  block_size: 5
+  time_step: 0.00001
+  seed: 66
+  pre_vmc_steps: 20
+  sample_stride: 10
+  max_snapshots: 4
+obdm:
+  n_radii: 5
+  n_directions: 3
+  particles_per_sample: 2
+  max_samples: 12
+  plateau_min_radius_fraction: 0.6
+  seed: 77
+  vmc:
+    steps: 80
+    burn_in: 20
+    thin: 10
+    seed: 88

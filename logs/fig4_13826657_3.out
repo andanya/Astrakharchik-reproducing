@@ -1,0 +1,1 @@
+[Fri Jun  5 18:30:48 EDT 2026] dipoles2d obdm configs/generated/fig4/fig4_obdm_x16_N256.yaml --output results/fig4/fig4_obdm_x16_N256.obdm.csv --summary-output results/fig4/fig4_obdm_x16_N256.summary.json

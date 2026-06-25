@@ -1,0 +1,16 @@
+dmc:
+  block_size: 200
+  equilibration: 20000
+  max_log_weight: 35.0
+  pre_vmc_steps: 200
+  seed: 20270208
+  steps: 120000
+  walkers: 2048
+  time_step: 6.64466618593527e-09
+  drift_clip: 0.007654655446197431
+trial:
+  match_distance_fraction: 0.25
+name: fig1_gas_x384_N400
+phase: gas
+density: 384.0
+n_particles: 400

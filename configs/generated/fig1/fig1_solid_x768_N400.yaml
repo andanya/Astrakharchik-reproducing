@@ -1,0 +1,18 @@
+dmc:
+  block_size: 200
+  equilibration: 20000
+  max_log_weight: 35.0
+  pre_vmc_steps: 200
+  seed: 20270208
+  steps: 120000
+  walkers: 2048
+  time_step: 2.349244259397891e-09
+  drift_clip: 0.005412658773652741
+trial:
+  match_distance_fraction: 0.25
+name: fig1_solid_x768_N400
+phase: solid
+density: 768.0
+lattice_shape:
+- 20
+- 20

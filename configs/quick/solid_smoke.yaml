@@ -1,0 +1,20 @@
+name: solid_smoke_x16_N4
+phase: solid
+density: 16.0
+lattice_shape: [2, 2]
+trial:
+  match_distance_fraction: 0.24
+  alpha: 45.0
+vmc:
+  steps: 80
+  burn_in: 20
+  thin: 5
+  seed: 33
+dmc:
+  walkers: 8
+  steps: 50
+  equilibration: 10
+  block_size: 5
+  time_step: 0.00001
+  seed: 44
+  pre_vmc_steps: 20

@@ -1,0 +1,1 @@
+[Fri Jun  5 18:30:48 EDT 2026] dipoles2d run configs/generated/fig1/fig1_gas_x128_N64.yaml --output results/fig1/fig1_gas_x128_N64.json

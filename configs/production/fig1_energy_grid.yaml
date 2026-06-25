@@ -1,0 +1,38 @@
+kind: dmc
+name_template: fig1_{phase}_x{density}_N{n}
+
+# Densities explicitly listed in the paper for the gas and crystal finite-size
+# studies.  The plotted x-axis variable is x = n r0^2.
+densities: [32, 48, 64, 96, 128, 196, 256, 384, 512, 768, 1024]
+
+# Same particle counts for gas and crystal.  The crystal entries are written as
+# commensurate triangular row-staggered cells; N = nx * ny.
+gas_n_particles: [64, 144, 256, 400]
+solid_lattice_shapes:
+  - [8, 8]
+  - [12, 12]
+  - [16, 16]
+  - [20, 20]
+
+base:
+  trial:
+    match_distance_fraction: 0.25
+  dmc:
+    walkers: 2048
+    steps: 120000
+    equilibration: 20000
+    block_size: 200
+    seed: 20270208
+    pre_vmc_steps: 200
+    max_log_weight: 35.0
+
+gas: {}
+solid: {}
+
+# Solid jobs use the package default alpha = 2/a_L^2 unless an optimized value is
+# inserted.  The time step is scaled so the extensive branching exponent remains
+# comparable across N and density.
+time_step_rule:
+  type: inverse_n_density_3half
+  factor: 0.02
+  drift_clip_mean_spacing_fraction: 0.15

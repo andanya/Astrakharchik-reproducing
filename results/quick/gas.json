@@ -1,0 +1,38 @@
+{
+  "block_energies": [
+    226.67463968815665,
+    229.83003799595798,
+    232.6770832905354,
+    239.55274302662218,
+    239.53584352135536,
+    238.80405426711758,
+    235.8076275820079,
+    239.4654153014504
+  ],
+  "config_path": "configs/quick/gas_smoke.yaml",
+  "density": 16.0,
+  "energy_raw": 235.29343058415043,
+  "energy_stderr": 1.7784003241885806,
+  "energy_tail_corrected": 436.3553604138972,
+  "ess_mean": 7.999980779661046,
+  "ess_min": 7.999970221239185,
+  "n_blocks": 8,
+  "n_particles": 4,
+  "name": "gas_smoke_x16_N4",
+  "phase": "gas",
+  "settings": {
+    "block_size": 5,
+    "drift_clip": null,
+    "equilibration": 10,
+    "max_log_weight": 50.0,
+    "max_snapshots": 256,
+    "pre_vmc_steps": 20,
+    "sample_stride": 0,
+    "seed": 22,
+    "steps": 50,
+    "time_step": 1e-05,
+    "walker_batch_size": 16,
+    "walkers": 8
+  },
+  "tail_correction": 201.06192982974676
+}

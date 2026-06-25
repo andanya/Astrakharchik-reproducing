@@ -1,0 +1,38 @@
+{
+  "block_energies": [
+    252.3049700992473,
+    250.62004062597876,
+    246.99932582395914,
+    255.82431011877756,
+    254.77283538893903,
+    257.3061275063517,
+    271.5066994947034,
+    260.72740434681947
+  ],
+  "config_path": "configs/quick/solid_smoke.yaml",
+  "density": 16.0,
+  "energy_raw": 256.257714175597,
+  "energy_stderr": 2.6360375489941963,
+  "energy_tail_corrected": 457.3196440053438,
+  "ess_mean": 7.999990196196532,
+  "ess_min": 7.999972440739304,
+  "n_blocks": 8,
+  "n_particles": 4,
+  "name": "solid_smoke_x16_N4",
+  "phase": "solid",
+  "settings": {
+    "block_size": 5,
+    "drift_clip": null,
+    "equilibration": 10,
+    "max_log_weight": 50.0,
+    "max_snapshots": 256,
+    "pre_vmc_steps": 20,
+    "sample_stride": 0,
+    "seed": 44,
+    "steps": 50,
+    "time_step": 1e-05,
+    "walker_batch_size": 16,
+    "walkers": 8
+  },
+  "tail_correction": 201.06192982974676
+}

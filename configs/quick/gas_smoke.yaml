@@ -1,0 +1,19 @@
+name: gas_smoke_x16_N4
+phase: gas
+density: 16.0
+n_particles: 4
+trial:
+  match_distance_fraction: 0.24
+vmc:
+  steps: 80
+  burn_in: 20
+  thin: 5
+  seed: 11
+dmc:
+  walkers: 8
+  steps: 50
+  equilibration: 10
+  block_size: 5
+  time_step: 0.00001
+  seed: 22
+  pre_vmc_steps: 20
