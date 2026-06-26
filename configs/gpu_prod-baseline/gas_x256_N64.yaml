@@ -1,0 +1,14 @@
+name: gas_x256_N64
+phase: gas
+density: 256.0
+n_particles: 64
+trial:
+  match_distance_fraction: 0.25
+dmc:
+  walkers: 1024
+  steps: 24000
+  equilibration: 6000
+  block_size: 180
+  time_step: 1.0e-05
+  seed: 20270601
+  max_log_weight: 35.0

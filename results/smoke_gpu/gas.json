@@ -1,0 +1,42 @@
+{
+  "backend": "gpu",
+  "block_energies": [
+    20039.39626204651,
+    19999.129155496164,
+    20035.93829105698,
+    20030.01528340944,
+    20045.60074951551,
+    20039.28502845105,
+    20013.58123627592,
+    19956.0329469151,
+    19991.493693360982,
+    20002.722273220927
+  ],
+  "config_path": "gpu_work/smoke/gas_smoke.yaml",
+  "density": 256.0,
+  "energy_raw": 20015.319491974857,
+  "energy_stderr": 8.955752383933707,
+  "energy_tail_corrected": 23232.310369250805,
+  "ess_mean": 125.97410011163709,
+  "ess_min": 123.56984444000271,
+  "n_blocks": 10,
+  "n_particles": 64,
+  "name": "gas_smoke_x256_N64",
+  "phase": "gas",
+  "settings": {
+    "block_size": 40,
+    "drift_clip": null,
+    "equilibration": 200,
+    "max_log_weight": 35.0,
+    "max_snapshots": 256,
+    "pre_vmc_steps": 200,
+    "sample_stride": 0,
+    "seed": 7,
+    "steps": 600,
+    "time_step": 1e-05,
+    "walker_batch_size": 16,
+    "walkers": 128
+  },
+  "tail_correction": 3216.990877275948,
+  "wall_seconds": 10.11781096458435
+}

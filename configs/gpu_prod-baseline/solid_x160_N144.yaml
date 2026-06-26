@@ -1,0 +1,16 @@
+name: solid_x160_N144
+phase: solid
+density: 160.0
+lattice_shape:
+- 12
+- 12
+trial:
+  match_distance_fraction: 0.25
+dmc:
+  walkers: 1024
+  steps: 24000
+  equilibration: 6000
+  block_size: 180
+  time_step: 1.349238e-05
+  seed: 20270601
+  max_log_weight: 35.0

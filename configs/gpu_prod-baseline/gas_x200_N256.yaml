@@ -1,0 +1,14 @@
+name: gas_x200_N256
+phase: gas
+density: 200.0
+n_particles: 256
+trial:
+  match_distance_fraction: 0.25
+dmc:
+  walkers: 1024
+  steps: 24000
+  equilibration: 6000
+  block_size: 180
+  time_step: 7.240773e-06
+  seed: 20270601
+  max_log_weight: 35.0

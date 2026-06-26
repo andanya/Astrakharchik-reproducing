@@ -1,0 +1,16 @@
+name: solid_x512_N256
+phase: solid
+density: 512.0
+lattice_shape:
+- 16
+- 16
+trial:
+  match_distance_fraction: 0.25
+dmc:
+  walkers: 1024
+  steps: 24000
+  equilibration: 6000
+  block_size: 180
+  time_step: 1.767767e-06
+  seed: 20270601
+  max_log_weight: 35.0

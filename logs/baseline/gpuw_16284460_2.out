@@ -1,0 +1,108 @@
+[Thu Jun 25 10:24:46 PM EDT 2026] worker 2 on a1124u19n01.mghpcc.ycrc.yale.edu
+NVIDIA H200, 9.0
+[Thu Jun 25 10:24:46 PM EDT 2026] worker 2 -> solid_x120_N64
+  step 0/24000 E/N=6775.55 Eref=6787.56 ess=1022
+  step 8000/24000 E/N=6746.46 Eref=6749.6 ess=1010
+  step 16000/24000 E/N=6747.04 Eref=6751.66 ess=1010
+solid_x120_N64: E/N=6756.1219 +/- 0.32, tail-corrected=7788.5546  [112.0s, 100 blocks, ess_min=1002]
+[Thu Jun 25 10:26:44 PM EDT 2026] worker 2 -> solid_x120_N144
+  step 0/24000 E/N=7101.44 Eref=7116.74 ess=1021
+  step 8000/24000 E/N=7077.87 Eref=7076.89 ess=998
+  step 16000/24000 E/N=7082.04 Eref=7078.27 ess=995
+solid_x120_N144: E/N=7074.7935 +/- 0.37, tail-corrected=7763.082  [490.0s, 100 blocks, ess_min=950]
+[Thu Jun 25 10:34:55 PM EDT 2026] worker 2 -> solid_x120_N256
+  step 0/24000 E/N=7258.86 Eref=7270.65 ess=1020
+  step 8000/24000 E/N=7223.86 Eref=7228.43 ess=994
+  step 16000/24000 E/N=7237.3 Eref=7233.74 ess=996
+solid_x120_N256: E/N=7238.0797 +/- 0.41, tail-corrected=7754.296  [1509.1s, 100 blocks, ess_min=968]
+[Thu Jun 25 11:00:05 PM EDT 2026] worker 2 -> solid_x160_N64
+  step 0/24000 E/N=10180.3 Eref=10200 ess=1020
+  step 8000/24000 E/N=10180.4 Eref=10181 ess=997
+  step 16000/24000 E/N=10182.6 Eref=10185.2 ess=1000
+solid_x160_N64: E/N=10183.599 +/- 0.43, tail-corrected=11773.133  [110.0s, 100 blocks, ess_min=965]
+[Thu Jun 25 11:01:56 PM EDT 2026] worker 2 -> solid_x160_N144
+  step 0/24000 E/N=10687.5 Eref=10705.2 ess=1021
+  step 8000/24000 E/N=10674.8 Eref=10674 ess=999
+  step 16000/24000 E/N=10674.2 Eref=10673.7 ess=1000
+solid_x160_N144: E/N=10678.826 +/- 0.45, tail-corrected=11738.516  [490.1s, 100 blocks, ess_min=969]
+[Thu Jun 25 11:10:07 PM EDT 2026] worker 2 -> solid_x160_N256
+  step 0/24000 E/N=10929.5 Eref=10942.6 ess=1021
+  step 8000/24000 E/N=10927.5 Eref=10931.4 ess=1000
+  step 16000/24000 E/N=10947.4 Eref=10940 ess=1003
+solid_x160_N256: E/N=10932.378 +/- 0.62, tail-corrected=11727.145  [1506.9s, 100 blocks, ess_min=977]
+[Thu Jun 25 11:35:15 PM EDT 2026] worker 2 -> solid_x200_N64
+  step 0/24000 E/N=13987.1 Eref=14007.3 ess=1020
+  step 8000/24000 E/N=14015.1 Eref=14009.7 ess=1001
+  step 16000/24000 E/N=13975.4 Eref=14006.3 ess=994
+solid_x200_N64: E/N=14020.867 +/- 0.55, tail-corrected=16242.309  [109.7s, 100 blocks, ess_min=976]
+[Thu Jun 25 11:37:06 PM EDT 2026] worker 2 -> solid_x200_N144
+  step 0/24000 E/N=14692.7 Eref=14711.3 ess=1021
+  step 8000/24000 E/N=14728.2 Eref=14711.5 ess=1006
+  step 16000/24000 E/N=14720.9 Eref=14719.1 ess=1004
+solid_x200_N144: E/N=14712.591 +/- 0.58, tail-corrected=16193.552  [491.0s, 100 blocks, ess_min=979]
+[Thu Jun 25 11:45:18 PM EDT 2026] worker 2 -> solid_x200_N256
+  step 0/24000 E/N=15029.7 Eref=15043.6 ess=1021
+  step 8000/24000 E/N=15055 Eref=15059.7 ess=1002
+  step 16000/24000 E/N=15063.5 Eref=15068.7 ess=1003
+solid_x200_N256: E/N=15063.88 +/- 0.75, tail-corrected=16174.601  [1507.0s, 100 blocks, ess_min=984]
+[Fri Jun 26 12:10:26 AM EDT 2026] worker 2 -> solid_x256_N64
+  step 0/24000 E/N=19897.8 Eref=19918.8 ess=1020
+  step 8000/24000 E/N=20013.1 Eref=19996.2 ess=1005
+  step 16000/24000 E/N=19975.9 Eref=19990.6 ess=1002
+solid_x256_N64: E/N=19985.73 +/- 0.86, tail-corrected=23202.721  [109.9s, 100 blocks, ess_min=993]
+[Fri Jun 26 12:12:17 AM EDT 2026] worker 2 -> solid_x256_N144
+  step 0/24000 E/N=20915.5 Eref=20935.1 ess=1021
+  step 8000/24000 E/N=20980.8 Eref=20983.7 ess=1007
+  step 16000/24000 E/N=20994.5 Eref=21002.8 ess=1005
+solid_x256_N144: E/N=20987.237 +/- 1, tail-corrected=23131.898  [490.1s, 100 blocks, ess_min=988]
+[Fri Jun 26 12:20:28 AM EDT 2026] worker 2 -> solid_x256_N256
+  step 0/24000 E/N=21402.5 Eref=21417.2 ess=1021
+  step 8000/24000 E/N=21513.4 Eref=21518 ess=1007
+  step 16000/24000 E/N=21517 Eref=21515.2 ess=1008
+solid_x256_N256: E/N=21497.852 +/- 1.2, tail-corrected=23106.347  [1506.9s, 100 blocks, ess_min=994]
+[Fri Jun 26 12:45:36 AM EDT 2026] worker 2 -> solid_x320_N64
+  step 0/24000 E/N=27390.7 Eref=27410.7 ess=1021
+  step 8000/24000 E/N=27575.3 Eref=27564.1 ess=1006
+  step 16000/24000 E/N=27597.2 Eref=27574.3 ess=1008
+solid_x320_N64: E/N=27557.01 +/- 1.1, tail-corrected=32052.892  [109.8s, 100 blocks, ess_min=995]
+[Fri Jun 26 12:47:26 AM EDT 2026] worker 2 -> solid_x320_N144
+  step 0/24000 E/N=28806.9 Eref=28827.4 ess=1021
+  step 8000/24000 E/N=28952.1 Eref=28951.2 ess=1009
+  step 16000/24000 E/N=28898.5 Eref=28910.6 ess=1009
+solid_x320_N144: E/N=28947.149 +/- 1.5, tail-corrected=31944.403  [490.2s, 100 blocks, ess_min=997]
+[Fri Jun 26 12:55:37 AM EDT 2026] worker 2 -> solid_x320_N256
+  step 0/24000 E/N=29486.9 Eref=29502 ess=1021
+  step 8000/24000 E/N=29672.4 Eref=29657.1 ess=1010
+  step 16000/24000 E/N=29694.1 Eref=29674.2 ess=1009
+solid_x320_N256: E/N=29665.705 +/- 1.8, tail-corrected=31913.645  [1507.1s, 100 blocks, ess_min=999]
+[Fri Jun 26 01:20:46 AM EDT 2026] worker 2 -> solid_x400_N64
+  step 0/24000 E/N=37735.2 Eref=37754.5 ess=1021
+  step 8000/24000 E/N=37983 Eref=37968.3 ess=1008
+  step 16000/24000 E/N=37999.1 Eref=38008.8 ess=1010
+solid_x400_N64: E/N=38016.592 +/- 1.6, tail-corrected=44299.778  [109.9s, 100 blocks, ess_min=995]
+[Fri Jun 26 01:22:37 AM EDT 2026] worker 2 -> solid_x400_N144
+  step 0/24000 E/N=39708.9 Eref=39729.6 ess=1021
+  step 8000/24000 E/N=39987.2 Eref=39976 ess=1010
+  step 16000/24000 E/N=40010.8 Eref=40003.9 ess=1011
+solid_x400_N144: E/N=39963.992 +/- 2.3, tail-corrected=44152.782  [490.3s, 100 blocks, ess_min=997]
+[Fri Jun 26 01:30:48 AM EDT 2026] worker 2 -> solid_x400_N256
+  step 0/24000 E/N=40659.5 Eref=40673.7 ess=1021
+  step 8000/24000 E/N=40996.2 Eref=40993.6 ess=1011
+  step 16000/24000 E/N=40928.8 Eref=40937.1 ess=1010
+solid_x400_N256: E/N=40958.107 +/- 2.5, tail-corrected=44099.699  [1507.1s, 100 blocks, ess_min=998]
+[Fri Jun 26 01:55:56 AM EDT 2026] worker 2 -> solid_x512_N64
+  step 0/24000 E/N=53837.4 Eref=53855.2 ess=1021
+  step 8000/24000 E/N=54309.3 Eref=54299 ess=1012
+  step 16000/24000 E/N=54325 Eref=54312.7 ess=1012
+solid_x512_N64: E/N=54308.108 +/- 2.4, tail-corrected=63407.132  [109.9s, 100 blocks, ess_min=1003]
+[Fri Jun 26 01:57:47 AM EDT 2026] worker 2 -> solid_x512_N144
+  step 0/24000 E/N=56689.2 Eref=56708.4 ess=1022
+  step 8000/24000 E/N=57085.6 Eref=57071.5 ess=1012
+  step 16000/24000 E/N=57098.3 Eref=57072.6 ess=1013
+solid_x512_N144: E/N=57130.321 +/- 2.9, tail-corrected=63196.338  [490.2s, 100 blocks, ess_min=1002]
+[Fri Jun 26 02:05:58 AM EDT 2026] worker 2 -> solid_x512_N256
+  step 0/24000 E/N=58064 Eref=58077.4 ess=1021
+  step 8000/24000 E/N=58577.9 Eref=58589.3 ess=1012
+  step 16000/24000 E/N=58581.7 Eref=58601.2 ess=1013
+solid_x512_N256: E/N=58564.33 +/- 3.7, tail-corrected=63113.842  [1506.6s, 100 blocks, ess_min=1002]
+[Fri Jun 26 02:31:06 AM EDT 2026] worker 2 finished; processed 21 config(s)

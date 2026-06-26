@@ -1,0 +1,14 @@
+name: solid_smoke_x256_N64
+phase: solid
+density: 256.0
+lattice_shape: [8, 8]
+trial:
+  match_distance_fraction: 0.25
+dmc:
+  walkers: 128
+  steps: 600
+  equilibration: 200
+  block_size: 40
+  time_step: 1.0e-05
+  seed: 7
+  max_log_weight: 35.0
