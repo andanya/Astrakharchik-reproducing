@@ -1,0 +1,130 @@
+{
+  "backend": "gpu",
+  "block_energies": [
+    21000.97238254865,
+    20948.75267208377,
+    21004.632824222637,
+    21044.00622472669,
+    21032.011343574763,
+    21014.83552836274,
+    21005.243060307163,
+    21034.71276055869,
+    20984.658888904156,
+    20993.69806367688
+  ],
+  "config_path": "gpu_work/smoke/solid_vo_smoke.yaml",
+  "density": 256.0,
+  "dmc_seconds": 9.853535890579224,
+  "energy_raw": 21006.352374896614,
+  "energy_stderr": 8.777538816272521,
+  "energy_tail_corrected": 23151.012959747248,
+  "ess_mean": 125.92108018691546,
+  "ess_min": 124.07086972059713,
+  "n_blocks": 10,
+  "n_particles": 144,
+  "name": "solid_vo_smoke_x256_N144",
+  "opt": {
+    "alpha": 443.4050067376325,
+    "match_distance_fraction_job": 0.19999999999999998,
+    "match_distance_fraction_ref": 0.3,
+    "ref_size": [
+      8,
+      8
+    ],
+    "rmatch_phys": 0.13959072886531493,
+    "scan": [
+      {
+        "acceptance": 0.5036372344715068,
+        "alpha": 443.4050067376325,
+        "alpha_coeff": 2.0,
+        "match_distance_fraction": 0.2,
+        "vmc_energy_per_particle": 20041.76959540174,
+        "vmc_stderr": 7.458495786885521
+      },
+      {
+        "acceptance": 0.5038195594204136,
+        "alpha": 1773.62002695053,
+        "alpha_coeff": 8.0,
+        "match_distance_fraction": 0.2,
+        "vmc_energy_per_particle": 20864.129894102178,
+        "vmc_stderr": 10.833933369031811
+      },
+      {
+        "acceptance": 0.49697946910375174,
+        "alpha": 7094.48010780212,
+        "alpha_coeff": 32.0,
+        "match_distance_fraction": 0.2,
+        "vmc_energy_per_particle": 24545.80693630783,
+        "vmc_stderr": 28.16530643177549
+      },
+      {
+        "acceptance": 0.502245987303629,
+        "alpha": 443.4050067376325,
+        "alpha_coeff": 2.0,
+        "match_distance_fraction": 0.25,
+        "vmc_energy_per_particle": 20062.3499791785,
+        "vmc_stderr": 5.9879937425055605
+      },
+      {
+        "acceptance": 0.5028973368873185,
+        "alpha": 1773.62002695053,
+        "alpha_coeff": 8.0,
+        "match_distance_fraction": 0.25,
+        "vmc_energy_per_particle": 20897.294367153863,
+        "vmc_stderr": 11.224442005213064
+      },
+      {
+        "acceptance": 0.4958554222462204,
+        "alpha": 7094.48010780212,
+        "alpha_coeff": 32.0,
+        "match_distance_fraction": 0.25,
+        "vmc_energy_per_particle": 24596.977419701343,
+        "vmc_stderr": 29.766592462356208
+      },
+      {
+        "acceptance": 0.49535006642986795,
+        "alpha": 443.4050067376325,
+        "alpha_coeff": 2.0,
+        "match_distance_fraction": 0.3,
+        "vmc_energy_per_particle": 20038.249023635453,
+        "vmc_stderr": 8.393312212138223
+      },
+      {
+        "acceptance": 0.5011370748323288,
+        "alpha": 1773.62002695053,
+        "alpha_coeff": 8.0,
+        "match_distance_fraction": 0.3,
+        "vmc_energy_per_particle": 20819.834684943427,
+        "vmc_stderr": 10.715530470919104
+      },
+      {
+        "acceptance": 0.4981756772194765,
+        "alpha": 7094.48010780212,
+        "alpha_coeff": 32.0,
+        "match_distance_fraction": 0.3,
+        "vmc_energy_per_particle": 24510.095720648624,
+        "vmc_stderr": 27.338441981969357
+      }
+    ],
+    "vmc_energy_per_particle": 20038.249023635453,
+    "vmc_stderr": 8.393312212138223
+  },
+  "opt_seconds": 13.448292016983032,
+  "phase": "solid",
+  "pipeline": "varopt",
+  "settings": {
+    "block_size": 50,
+    "drift_clip": null,
+    "equilibration": 300,
+    "max_log_weight": 35.0,
+    "max_snapshots": 256,
+    "pre_vmc_steps": 200,
+    "sample_stride": 0,
+    "seed": 7,
+    "steps": 800,
+    "time_step": 6.7e-06,
+    "walker_batch_size": 16,
+    "walkers": 128
+  },
+  "tail_correction": 2144.660584850632
+}

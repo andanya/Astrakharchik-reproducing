@@ -1,0 +1,118 @@
+[Fri Jun 26 03:50:25 PM EDT 2026] varopt worker 1 on a1124u11n01.mghpcc.ycrc.yale.edu
+NVIDIA H200, 9.0
+[Fri Jun 26 03:50:25 PM EDT 2026] varopt worker 1 -> gas_x120_N64
+  step 0/24000 E/N=6573.25 Eref=6561.66 ess=1023
+  step 8000/24000 E/N=6752.15 Eref=6751.13 ess=1015
+  step 16000/24000 E/N=6743.71 Eref=6746.13 ess=1014
+gas_x120_N64: opt[frac_ref=0.2 frac_job=0.2 alpha=0 E_vmc/N=6831.81]  DMC E/N=6742.7198 +/- 0.27, tail-corrected=7775.1525  [opt 20s + dmc 109s]
+[Fri Jun 26 03:52:42 PM EDT 2026] varopt worker 1 -> gas_x120_N144
+  step 0/24000 E/N=6907.87 Eref=6899.12 ess=1021
+  step 8000/24000 E/N=7065.09 Eref=7062.88 ess=1004
+  step 16000/24000 E/N=7062.48 Eref=7059.1 ess=1002
+gas_x120_N144: opt[frac_ref=0.2 frac_job=0.133 alpha=0 E_vmc/N=6831.81]  DMC E/N=7058.1157 +/- 0.33, tail-corrected=7746.4042  [opt 13s + dmc 489s]
+[Fri Jun 26 04:01:05 PM EDT 2026] varopt worker 1 -> solid_x120_N64
+  step 0/24000 E/N=6775.55 Eref=6787.56 ess=1022
+  step 8000/24000 E/N=6746.46 Eref=6749.6 ess=1010
+  step 16000/24000 E/N=6747.04 Eref=6751.66 ess=1010
+solid_x120_N64: opt[frac_ref=0.25 frac_job=0.25 alpha=207.8 E_vmc/N=6829.46]  DMC E/N=6756.1219 +/- 0.32, tail-corrected=7788.5546  [opt 64s + dmc 109s]
+[Fri Jun 26 04:04:00 PM EDT 2026] varopt worker 1 -> solid_x120_N144
+  step 0/24000 E/N=7108.12 Eref=7124.04 ess=1020
+  step 8000/24000 E/N=7074.43 Eref=7071.99 ess=994
+  step 16000/24000 E/N=7069.17 Eref=7067.34 ess=998
+solid_x120_N144: opt[frac_ref=0.25 frac_job=0.167 alpha=207.8 E_vmc/N=6829.46]  DMC E/N=7073.5596 +/- 0.32, tail-corrected=7761.848  [opt 63s + dmc 490s]
+[Fri Jun 26 04:13:14 PM EDT 2026] varopt worker 1 -> solid_x120_N256
+  step 0/24000 E/N=7268.64 Eref=7281.68 ess=1020
+  step 8000/24000 E/N=7242.79 Eref=7240.17 ess=999
+  step 16000/24000 E/N=7220.99 Eref=7223.73 ess=994
+solid_x120_N256: opt[frac_ref=0.25 frac_job=0.125 alpha=207.8 E_vmc/N=6829.46]  DMC E/N=7238.0205 +/- 0.37, tail-corrected=7754.2369  [opt 63s + dmc 1509s]
+[Fri Jun 26 04:39:27 PM EDT 2026] varopt worker 1 -> solid_x160_N64
+  step 0/24000 E/N=10134.3 Eref=10148.3 ess=1021
+  step 8000/24000 E/N=10188 Eref=10182.7 ess=1001
+  step 16000/24000 E/N=10177.6 Eref=10186.6 ess=998
+solid_x160_N64: opt[frac_ref=0.2 frac_job=0.2 alpha=277.1 E_vmc/N=10293]  DMC E/N=10184.122 +/- 0.39, tail-corrected=11773.656  [opt 63s + dmc 110s]
+[Fri Jun 26 04:42:22 PM EDT 2026] varopt worker 1 -> solid_x160_N144
+  step 0/24000 E/N=10653.7 Eref=10667 ess=1021
+  step 8000/24000 E/N=10681.3 Eref=10679.4 ess=999
+  step 16000/24000 E/N=10692.7 Eref=10681.1 ess=1003
+solid_x160_N144: opt[frac_ref=0.2 frac_job=0.133 alpha=277.1 E_vmc/N=10293]  DMC E/N=10678.721 +/- 0.51, tail-corrected=11738.41  [opt 63s + dmc 489s]
+[Fri Jun 26 04:51:35 PM EDT 2026] varopt worker 1 -> solid_x160_N256
+  step 0/24000 E/N=10901.3 Eref=10911.7 ess=1021
+  step 8000/24000 E/N=10916.6 Eref=10920.8 ess=999
+  step 16000/24000 E/N=10949.3 Eref=10942.3 ess=1002
+solid_x160_N256: opt[frac_ref=0.2 frac_job=0.1 alpha=277.1 E_vmc/N=10293]  DMC E/N=10932.477 +/- 0.61, tail-corrected=11727.244  [opt 63s + dmc 1506s]
+[Fri Jun 26 05:17:46 PM EDT 2026] varopt worker 1 -> solid_x200_N64
+  step 0/24000 E/N=13987.1 Eref=14007.3 ess=1020
+  step 8000/24000 E/N=14015.1 Eref=14009.7 ess=1001
+  step 16000/24000 E/N=13975.4 Eref=14006.3 ess=994
+solid_x200_N64: opt[frac_ref=0.25 frac_job=0.25 alpha=346.4 E_vmc/N=14158.4]  DMC E/N=14020.867 +/- 0.55, tail-corrected=16242.309  [opt 63s + dmc 109s]
+[Fri Jun 26 05:20:40 PM EDT 2026] varopt worker 1 -> solid_x200_N144
+  step 0/24000 E/N=14704 Eref=14723.9 ess=1021
+  step 8000/24000 E/N=14699.8 Eref=14694.6 ess=1000
+  step 16000/24000 E/N=14721.2 Eref=14726.8 ess=1001
+solid_x200_N144: opt[frac_ref=0.25 frac_job=0.167 alpha=346.4 E_vmc/N=14158.4]  DMC E/N=14712.643 +/- 0.84, tail-corrected=16193.604  [opt 64s + dmc 490s]
+[Fri Jun 26 05:29:55 PM EDT 2026] varopt worker 1 -> solid_x200_N256
+  step 0/24000 E/N=15047 Eref=15062.8 ess=1020
+  step 8000/24000 E/N=15029.3 Eref=15049.3 ess=998
+  step 16000/24000 E/N=15083.1 Eref=15073.3 ess=1005
+solid_x200_N256: opt[frac_ref=0.25 frac_job=0.125 alpha=346.4 E_vmc/N=14158.4]  DMC E/N=15065.683 +/- 0.91, tail-corrected=16176.404  [opt 63s + dmc 1506s]
+[Fri Jun 26 05:56:05 PM EDT 2026] varopt worker 1 -> solid_x256_N64
+  step 0/24000 E/N=19897.8 Eref=19918.8 ess=1020
+  step 8000/24000 E/N=20013.1 Eref=19996.2 ess=1005
+  step 16000/24000 E/N=19975.9 Eref=19990.6 ess=1002
+solid_x256_N64: opt[frac_ref=0.25 frac_job=0.25 alpha=443.4 E_vmc/N=20173.2]  DMC E/N=19985.73 +/- 0.86, tail-corrected=23202.721  [opt 64s + dmc 109s]
+[Fri Jun 26 05:58:59 PM EDT 2026] varopt worker 1 -> solid_x256_N144
+  step 0/24000 E/N=20931.4 Eref=20951.6 ess=1021
+  step 8000/24000 E/N=20981 Eref=20968.8 ess=1006
+  step 16000/24000 E/N=20989.7 Eref=20993 ess=1006
+solid_x256_N144: opt[frac_ref=0.25 frac_job=0.167 alpha=443.4 E_vmc/N=20173.2]  DMC E/N=20983.456 +/- 1.1, tail-corrected=23128.117  [opt 63s + dmc 489s]
+[Fri Jun 26 06:08:13 PM EDT 2026] varopt worker 1 -> gas_x320_N64
+  step 0/24000 E/N=27232 Eref=27211.5 ess=1021
+  step 8000/24000 E/N=27605.8 Eref=27600.3 ess=1008
+  step 16000/24000 E/N=27634 Eref=27630.7 ess=1009
+gas_x320_N64: opt[frac_ref=0.25 frac_job=0.25 alpha=0 E_vmc/N=27979.4]  DMC E/N=27639.229 +/- 1.4, tail-corrected=32135.111  [opt 13s + dmc 109s]
+[Fri Jun 26 06:10:16 PM EDT 2026] varopt worker 1 -> gas_x320_N144
+  step 0/24000 E/N=28639.9 Eref=28628.9 ess=1021
+  step 8000/24000 E/N=29006.5 Eref=29003.7 ess=1010
+  step 16000/24000 E/N=28982.7 Eref=28981.3 ess=1011
+gas_x320_N144: opt[frac_ref=0.25 frac_job=0.167 alpha=0 E_vmc/N=27979.4]  DMC E/N=29022.893 +/- 1.6, tail-corrected=32020.147  [opt 13s + dmc 489s]
+[Fri Jun 26 06:18:38 PM EDT 2026] varopt worker 1 -> gas_x320_N256
+  step 0/24000 E/N=29312.2 Eref=29305.1 ess=1021
+  step 8000/24000 E/N=29694.6 Eref=29701.9 ess=1008
+  step 16000/24000 E/N=29731.9 Eref=29738.1 ess=1012
+gas_x320_N256: opt[frac_ref=0.25 frac_job=0.125 alpha=0 E_vmc/N=27979.4]  DMC E/N=29723.682 +/- 1.9, tail-corrected=31971.622  [opt 13s + dmc 1505s]
+[Fri Jun 26 06:43:58 PM EDT 2026] varopt worker 1 -> solid_x320_N256
+  step 0/24000 E/N=29516.5 Eref=29533.6 ess=1021
+  step 8000/24000 E/N=29655.5 Eref=29646.4 ess=1010
+  step 16000/24000 E/N=29700.9 Eref=29689.2 ess=1010
+solid_x320_N256: opt[frac_ref=0.25 frac_job=0.125 alpha=554.3 E_vmc/N=27793.6]  DMC E/N=29658.818 +/- 1.7, tail-corrected=31906.759  [opt 63s + dmc 1506s]
+[Fri Jun 26 07:10:08 PM EDT 2026] varopt worker 1 -> solid_x400_N64
+  step 0/24000 E/N=37735.2 Eref=37754.5 ess=1021
+  step 8000/24000 E/N=37983 Eref=37968.3 ess=1008
+  step 16000/24000 E/N=37999.1 Eref=38008.8 ess=1010
+solid_x400_N64: opt[frac_ref=0.25 frac_job=0.25 alpha=692.8 E_vmc/N=38335.1]  DMC E/N=38016.592 +/- 1.6, tail-corrected=44299.778  [opt 63s + dmc 110s]
+[Fri Jun 26 07:13:02 PM EDT 2026] varopt worker 1 -> solid_x400_N144
+  step 0/24000 E/N=39735.2 Eref=39755.7 ess=1021
+  step 8000/24000 E/N=39919.1 Eref=39919.9 ess=1011
+  step 16000/24000 E/N=39936.7 Eref=39976.2 ess=1007
+solid_x400_N144: opt[frac_ref=0.25 frac_job=0.167 alpha=692.8 E_vmc/N=38335.1]  DMC E/N=39964.36 +/- 2, tail-corrected=44153.15  [opt 64s + dmc 490s]
+[Fri Jun 26 07:22:17 PM EDT 2026] varopt worker 1 -> gas_x512_N64
+  step 0/24000 E/N=53603.3 Eref=53544.7 ess=1021
+  step 8000/24000 E/N=54521.3 Eref=54576.8 ess=1012
+  step 16000/24000 E/N=54561.1 Eref=54566.7 ess=1011
+gas_x512_N64: opt[frac_ref=0.2 frac_job=0.2 alpha=0 E_vmc/N=55205.1]  DMC E/N=54547.666 +/- 2.9, tail-corrected=63646.69  [opt 13s + dmc 109s]
+[Fri Jun 26 07:24:20 PM EDT 2026] varopt worker 1 -> gas_x512_N144
+  step 0/24000 E/N=56470.5 Eref=56436.3 ess=1021
+  step 8000/24000 E/N=57339.8 Eref=57320.3 ess=1013
+  step 16000/24000 E/N=57294 Eref=57300.2 ess=1012
+gas_x512_N144: opt[frac_ref=0.2 frac_job=0.133 alpha=0 E_vmc/N=55205.1]  DMC E/N=57348.727 +/- 4, tail-corrected=63414.744  [opt 13s + dmc 488s]
+[Fri Jun 26 07:32:42 PM EDT 2026] varopt worker 1 -> gas_x512_N256
+  step 0/24000 E/N=57839.3 Eref=57817.8 ess=1021
+  step 8000/24000 E/N=58787.7 Eref=58754.2 ess=1013
+  step 16000/24000 E/N=58810.8 Eref=58831 ess=1013
+gas_x512_N256: opt[frac_ref=0.2 frac_job=0.1 alpha=0 E_vmc/N=55205.1]  DMC E/N=58783.059 +/- 3.5, tail-corrected=63332.571  [opt 13s + dmc 1505s]
+[Fri Jun 26 07:58:02 PM EDT 2026] varopt worker 1 -> solid_x512_N256
+  step 0/24000 E/N=58110.6 Eref=58128.2 ess=1021
+  step 8000/24000 E/N=58516.5 Eref=58541.1 ess=1012
+  step 16000/24000 E/N=58583 Eref=58588.5 ess=1013
+solid_x512_N256: opt[frac_ref=0.25 frac_job=0.125 alpha=886.8 E_vmc/N=54738.3]  DMC E/N=58548.669 +/- 3.2, tail-corrected=63098.181  [opt 64s + dmc 1507s]
+[Fri Jun 26 08:24:15 PM EDT 2026] varopt worker 1 finished; processed 23 config(s)

@@ -1,0 +1,79 @@
+{
+  "backend": "gpu",
+  "block_energies": [
+    20072.456200727396,
+    20059.100009322374,
+    20022.433319442967,
+    20011.672494246595,
+    20051.98588917877,
+    20053.366402015617,
+    20055.71981375664,
+    20074.368627361564,
+    20084.33533066076,
+    20094.68196566309
+  ],
+  "config_path": "gpu_work/smoke/gas_vo_smoke.yaml",
+  "density": 256.0,
+  "dmc_seconds": 2.0570831298828125,
+  "energy_raw": 20058.01200523758,
+  "energy_stderr": 8.159046846617795,
+  "energy_tail_corrected": 23275.002882513527,
+  "ess_mean": 125.93695333092825,
+  "ess_min": 124.02028395950751,
+  "n_blocks": 10,
+  "n_particles": 64,
+  "name": "gas_vo_smoke_x256_N64",
+  "opt": {
+    "alpha": 0.0,
+    "match_distance_fraction_job": 0.3,
+    "match_distance_fraction_ref": 0.3,
+    "ref_size": 64,
+    "rmatch_phys": 0.15,
+    "scan": [
+      {
+        "acceptance": 0.502157149647053,
+        "alpha": 0.0,
+        "alpha_coeff": 0.0,
+        "match_distance_fraction": 0.2,
+        "vmc_energy_per_particle": 20116.623028151625,
+        "vmc_stderr": 10.882487003575555
+      },
+      {
+        "acceptance": 0.5042484529374143,
+        "alpha": 0.0,
+        "alpha_coeff": 0.0,
+        "match_distance_fraction": 0.25,
+        "vmc_energy_per_particle": 20110.8162560339,
+        "vmc_stderr": 9.20192727522281
+      },
+      {
+        "acceptance": 0.5007402015467672,
+        "alpha": 0.0,
+        "alpha_coeff": 0.0,
+        "match_distance_fraction": 0.3,
+        "vmc_energy_per_particle": 20109.030344466028,
+        "vmc_stderr": 11.695093053322449
+      }
+    ],
+    "vmc_energy_per_particle": 20109.030344466028,
+    "vmc_stderr": 11.695093053322449
+  },
+  "opt_seconds": 11.157373189926147,
+  "phase": "gas",
+  "pipeline": "varopt",
+  "settings": {
+    "block_size": 50,
+    "drift_clip": null,
+    "equilibration": 300,
+    "max_log_weight": 35.0,
+    "max_snapshots": 256,
+    "pre_vmc_steps": 200,
+    "sample_stride": 0,
+    "seed": 7,
+    "steps": 800,
+    "time_step": 1e-05,
+    "walker_batch_size": 16,
+    "walkers": 128
+  },
+  "tail_correction": 3216.990877275948
+}

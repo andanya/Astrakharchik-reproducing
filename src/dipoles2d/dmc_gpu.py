@@ -45,6 +45,8 @@ class _GPUTrial:
     phase: str
     alpha: float
     sites: cp.ndarray | None  # (N, 2) crystal lattice sites or None
+    log_c1: float = 0.0       # short-branch log f2 offset (used by VMC log_psi)
+    log_c2: float = 0.0       # long-branch log f2 offset (used by VMC log_psi)
 
 
 def _to_gpu_trial(trial: TrialWavefunction) -> _GPUTrial:
@@ -62,6 +64,8 @@ def _to_gpu_trial(trial: TrialWavefunction) -> _GPUTrial:
         phase=trial.phase,
         alpha=float(trial.alpha),
         sites=sites,
+        log_c1=float(trial.pair.log_c1),
+        log_c2=float(trial.pair.log_c2),
     )
 
 

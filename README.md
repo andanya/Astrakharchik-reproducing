@@ -39,6 +39,7 @@ of the working code, with a file reference so you can read the rest in context.
 7. [Validation, benchmarking and calibration](#7-validation-benchmarking-and-calibration)
 8. [Running it on the cluster (the worker queue)](#8-running-it-on-the-cluster-the-worker-queue)
 9. [File map and how to run end‑to‑end](#9-file-map-and-how-to-run-end-to-end)
+10. [Variational optimization of the trial (-varopt)](#10-variational-optimization-of-the-trial--varopt)
 
 ---
 
@@ -683,3 +684,53 @@ the `configs/production` grid) still works and is documented in
 `docs/README_cpu_baseline.md`; the GPU path above supersedes it for production
 because it is $\sim 10\text{–}100\times$ faster on the
 $\text{walkers}\cdot\text{steps}\cdot N^2$ hot loop.
+
+---
+
+## 10. Variational optimization of the trial (-varopt)
+
+The **baseline** run (§§1–9) used *fixed* trial parameters
+($R_{\text{match}}/L = 0.25$, Nosanow $\alpha = 2/a_L^2$). Because the
+gas–crystal transition is the crossing of two nearly-degenerate equations of
+state, the result is hypersensitive to the trial quality. The **`-varopt`**
+pipeline adds the paper's variational step: at each density the trial is
+optimized by **minimizing the VMC energy** before the DMC run.
+
+**What is optimized** (the parameters the paper varies):
+- **gas:** the Jastrow matching point $R_{\text{match}}$;
+- **crystal:** $R_{\text{match}}$ **and** the Nosanow width $\alpha$ (which pins
+  particles to lattice sites and keeps the metastable crystal from melting).
+
+**How** (the inferred recipe — the PRL does not give an algorithm):
+`gpu_work/run_gpu-varopt.py` scans a grid of parameters, evaluates the VMC energy
+of each with a GPU Metropolis sampler of $|\Psi_T|^2$
+(`src/dipoles2d/vmc_gpu.py`), and takes the minimizer. The optimization is run on
+a cheap $N=64$ reference system because the optimal *physical* $R_{\text{match}}$
+and $\alpha$ depend on density, not system size; they are then mapped to the
+job's actual $N$ (preserving the physical matching distance) and fed into the
+**same DMC engine** as the baseline.
+
+The GPU VMC is validated in `gpu_work/validate_vmc-varopt.py`: $\log\Psi_T$
+matches the CPU trial to $\sim10^{-16}$, and the VMC energy matches the CPU
+single-particle Metropolis sampler within statistics.
+
+**Run it** (same long-lived H200 worker queue as the baseline; each claim does
+optimize-then-DMC for one config):
+
+```bash
+bash submit_gpu-varopt.sh          # or: NWORKERS=1 bash submit_gpu-varopt.sh
+```
+
+**`-varopt` artifacts** (parallel to the baseline naming):
+- scripts: `submit_gpu-varopt.sh`, `gpu_work/make_grid-varopt.py`,
+  `gpu_work/run_gpu-varopt.py`, `gpu_work/validate_vmc-varopt.py`
+  (engine: `src/dipoles2d/vmc_gpu.py`, untagged like `dmc_gpu.py`);
+- configs/manifest: `configs/gpu_varopt/`, `runs/gpu_varopt_manifest.txt`;
+- results: `results/gpu_varopt/*.json` (each records the optimized
+  $R_{\text{match}}$, $\alpha$ and the full VMC scan under an `opt` key);
+- analysis: `results/analysis_gpu-varopt/transition-varopt.json`,
+  `…/fig1_energy-varopt.png`; logs: `logs/varopt/`.
+
+The transition density from this run is in
+`results/analysis_gpu-varopt/transition-varopt.json`, directly comparable to the
+baseline's `results/analysis_gpu-baseline/transition-baseline.json`.

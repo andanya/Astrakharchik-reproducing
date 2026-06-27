@@ -1,0 +1,9 @@
+name: solid_vo_smoke_x256_N144
+phase: solid
+density: 256.0
+lattice_shape: [12, 12]
+dmc: {walkers: 128, steps: 800, equilibration: 300, block_size: 50, time_step: 6.7e-06, seed: 7, max_log_weight: 35.0}
+varopt:
+  rmatch_fractions: [0.2, 0.25, 0.3]
+  alpha_coeffs: [2.0, 8.0, 32.0]
+  vmc: {walkers: 256, sweeps: 500, burn_in: 150, measure_every: 5, seed: 7}
