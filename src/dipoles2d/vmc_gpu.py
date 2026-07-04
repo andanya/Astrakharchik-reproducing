@@ -43,7 +43,10 @@ def _pair_logvalue(r: cp.ndarray, gt: _GPUTrial) -> cp.ndarray:
     z = 2.0 / cp.sqrt(r)
     short_log = cp.log(csp.k0e(z)) - z           # log K0(2/sqrt r), underflow-safe
     log_short = gt.log_c1 + short_log
-    log_long = gt.log_c2 - gt.c3 / r - gt.c3 / (L - r)
+    if gt.tail_form == "sum":
+        log_long = gt.log_c2 + cp.log(cp.exp(-gt.c3 / r) + cp.exp(-gt.c3 / (L - r)))
+    else:
+        log_long = gt.log_c2 - gt.c3 / r - gt.c3 / (L - r)
     return cp.where(r < gt.match_distance, log_short, log_long)
 
 
@@ -150,6 +153,7 @@ def optimize_trial_gpu(
     rmatch_fractions,
     alpha_coeffs,
     vmc_kwargs: dict,
+    tail_form: str = "product",
 ) -> OptResult:
     """Scan (Rmatch[, alpha]) and return the variational-energy minimizer.
 
@@ -169,7 +173,7 @@ def optimize_trial_gpu(
             alpha = 0.0 if phase == "gas" else float(coeff) / spacing**2
             trial = make_trial(
                 phase=phase, box=box, match_distance_fraction=float(frac),
-                alpha=alpha, sites=sites,
+                alpha=alpha, sites=sites, tail_form=tail_form,
             )
             gt = _to_gpu_trial(trial)
             res = vmc_energy_gpu(gt, n_particles=n_particles, **vmc_kwargs)
@@ -206,6 +210,7 @@ def optimize_from_config(config: dict) -> OptResult:
     rmatch_fractions = vo.get("rmatch_fractions", [0.2, 0.25, 0.3, 0.35])
     alpha_coeffs = vo.get("alpha_coeffs", [2.0, 4.0, 8.0, 16.0, 32.0])
     vmc_kwargs = dict(vo.get("vmc", {}))
+    tail_form = str(vo.get("tail_form", config.get("trial", {}).get("tail_form", "product")))
     return optimize_trial_gpu(
         phase=str(config["phase"]),
         box=box,
@@ -215,4 +220,5 @@ def optimize_from_config(config: dict) -> OptResult:
         rmatch_fractions=rmatch_fractions,
         alpha_coeffs=alpha_coeffs,
         vmc_kwargs=vmc_kwargs,
+        tail_form=tail_form,
     )

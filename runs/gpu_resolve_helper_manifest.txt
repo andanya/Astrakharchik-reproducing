@@ -1,0 +1,9 @@
+cut_solid_x256_N30	gpu_resolve-cut
+cut_solid_x256_N56	gpu_resolve-cut
+cut_solid_x256_N90	gpu_resolve-cut
+cut_solid_x256_N120	gpu_resolve-cut
+cut_solid_x256_N224	gpu_resolve-cut
+cut_solid_x256_N288	gpu_resolve-cut
+cut_gas_x256_N64	gpu_resolve-cut
+cut_gas_x256_N144	gpu_resolve-cut
+cut_gas_x256_N256	gpu_resolve-cut

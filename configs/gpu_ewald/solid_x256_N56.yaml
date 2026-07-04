@@ -1,0 +1,33 @@
+name: solid_x256_N56
+phase: solid
+density: 256.0
+lattice_shape:
+- 7
+- 8
+dmc:
+  walkers: 1024
+  steps: 20000
+  equilibration: 5000
+  block_size: 150
+  time_step: 1.069045e-05
+  seed: 20270601
+  max_log_weight: 35.0
+varopt:
+  tail_form: product
+  rmatch_fractions:
+  - 0.15
+  - 0.2
+  - 0.25
+  - 0.3
+  - 0.35
+  alpha_coeffs:
+  - 6.0
+  vmc:
+    walkers: 512
+    sweeps: 1000
+    burn_in: 300
+    measure_every: 5
+    seed: 12345
+ewald:
+  eta_scale: 6.0
+  g_shells: 8

@@ -1,0 +1,44 @@
+[Thu Jul  2 02:20:14 PM EDT 2026] resolve helper on a1128u11n01.mghpcc.ycrc.yale.edu
+NVIDIA RTX 5000 Ada Generation
+[Thu Jul  2 02:20:14 PM EDT 2026] helper -> cut_solid_x256_N30 (gpu_resolve-cut)
+  step 0/20000 E/N=18155.4 Eref=18136.9 ess=1017
+  step 8000/20000 E/N=17958.7 Eref=17928.8 ess=983
+  step 16000/20000 E/N=17919 Eref=17944.8 ess=982
+cut_solid_x256_N30 [cut]: E/N raw=17945.782 tail-corrected=22644.498 +/- 1.4  [opt 24s + dmc 92s]
+[Thu Jul  2 02:22:13 PM EDT 2026] helper -> cut_solid_x256_N56 (gpu_resolve-cut)
+  step 0/20000 E/N=20015.6 Eref=20089 ess=1012
+  step 8000/20000 E/N=19386.3 Eref=19349.1 ess=987
+  step 16000/20000 E/N=19393.3 Eref=19374 ess=985
+cut_solid_x256_N56 [cut]: E/N raw=19368.763 tail-corrected=22807.871 +/- 1.3  [opt 24s + dmc 326s]
+[Thu Jul  2 02:28:04 PM EDT 2026] helper -> cut_solid_x256_N90 (gpu_resolve-cut)
+  step 0/20000 E/N=20840.1 Eref=20915.8 ess=1009
+  step 8000/20000 E/N=20095.4 Eref=20094.8 ess=982
+  step 16000/20000 E/N=20103.9 Eref=20122.2 ess=984
+cut_solid_x256_N90 [cut]: E/N raw=20104.182 tail-corrected=22816.987 +/- 1.3  [opt 24s + dmc 880s]
+[Thu Jul  2 02:43:09 PM EDT 2026] helper -> cut_solid_x256_N120 (gpu_resolve-cut)
+  step 0/20000 E/N=21257.4 Eref=21329.3 ess=1010
+  step 8000/20000 E/N=20565.6 Eref=20540.7 ess=989
+  step 16000/20000 E/N=20534.1 Eref=20519.1 ess=986
+cut_solid_x256_N120 [cut]: E/N raw=20498.939 tail-corrected=22848.297 +/- 1.2  [opt 24s + dmc 1551s]
+[Thu Jul  2 03:09:25 PM EDT 2026] helper -> cut_solid_x256_N224 (gpu_resolve-cut)
+  step 0/20000 E/N=21941.5 Eref=21984.3 ess=1009
+  step 8000/20000 E/N=21190.4 Eref=21190.1 ess=982
+  step 16000/20000 E/N=21220.4 Eref=21234.9 ess=988
+cut_solid_x256_N224 [cut]: E/N raw=21203.222 tail-corrected=22922.776 +/- 1.4  [opt 24s + dmc 5335s]
+[Thu Jul  2 04:38:44 PM EDT 2026] helper -> cut_solid_x256_N288 (gpu_resolve-cut)
+  step 0/20000 E/N=22167.6 Eref=22216.8 ess=1009
+  step 8000/20000 E/N=21419.4 Eref=21427.5 ess=986
+  step 16000/20000 E/N=21313.7 Eref=21336.1 ess=982
+cut_solid_x256_N288 [cut]: E/N raw=21413.903 tail-corrected=22930.407 +/- 1.5  [opt 24s + dmc 8771s]
+[Thu Jul  2 07:05:20 PM EDT 2026] helper -> cut_gas_x256_N64 (gpu_resolve-cut)
+  step 0/20000 E/N=19365.7 Eref=19345.8 ess=1021
+  step 8000/20000 E/N=19691.9 Eref=19720.2 ess=1004
+  step 16000/20000 E/N=19703.7 Eref=19688.4 ess=1008
+cut_gas_x256_N64 [cut]: E/N raw=19710.648 tail-corrected=22927.639 +/- 0.9  [opt 32s + dmc 431s]
+[Thu Jul  2 07:13:04 PM EDT 2026] helper -> cut_gas_x256_N144 (gpu_resolve-cut)
+  step 0/20000 E/N=20509 Eref=20500.9 ess=1021
+  step 8000/20000 E/N=20813.7 Eref=20791.8 ess=1008
+  step 16000/20000 E/N=20818.5 Eref=20805.8 ess=1011
+cut_gas_x256_N144 [cut]: E/N raw=20801.17 tail-corrected=22945.83 +/- 1.2  [opt 31s + dmc 2222s]
+[Thu Jul  2 07:50:39 PM EDT 2026] helper -> cut_gas_x256_N256 (gpu_resolve-cut)
+  step 0/20000 E/N=21046.5 Eref=21040.3 ess=1021

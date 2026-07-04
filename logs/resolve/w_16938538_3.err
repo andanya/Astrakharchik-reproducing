@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/da753/Astrakharchik-reproducing/gpu_work/run_gpu-resolve.py", line 149, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/da753/Astrakharchik-reproducing/gpu_work/run_gpu-resolve.py", line 47, in main
+    box, lattice, n_particles = system_from_config(config)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/da753/Astrakharchik-reproducing/src/dipoles2d/config.py", line 33, in system_from_config
+    lattice = triangular_lattice(nx, ny, density)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/da753/Astrakharchik-reproducing/src/dipoles2d/geometry.py", line 98, in triangular_lattice
+    raise ValueError("ny must be even for a row-shifted triangular PBC cell.")
+ValueError: ny must be even for a row-shifted triangular PBC cell.

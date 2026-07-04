@@ -21,7 +21,7 @@ The short-distance modified Bessel functions are provided by
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 import numpy as np
 
@@ -47,6 +47,8 @@ class _GPUTrial:
     sites: cp.ndarray | None  # (N, 2) crystal lattice sites or None
     log_c1: float = 0.0       # short-branch log f2 offset (used by VMC log_psi)
     log_c2: float = 0.0       # long-branch log f2 offset (used by VMC log_psi)
+    tail_form: str = "product"  # "product" or "sum" (Astrakharchik) long-range tail
+    pot_half_box: bool = False  # True: truncate V at r < L/2 (paper's Eq.(2) scheme)
 
 
 def _to_gpu_trial(trial: TrialWavefunction) -> _GPUTrial:
@@ -66,6 +68,7 @@ def _to_gpu_trial(trial: TrialWavefunction) -> _GPUTrial:
         sites=sites,
         log_c1=float(trial.pair.log_c1),
         log_c2=float(trial.pair.log_c2),
+        tail_form=str(getattr(trial.pair, "tail_form", "product")),
     )
 
 
@@ -87,10 +90,20 @@ def _pair_derivatives(r: cp.ndarray, gt: _GPUTrial) -> tuple[cp.ndarray, cp.ndar
     a_z = -1.0 - ratio / z + ratio * ratio
     upp_short = -a_z * r ** -3.0 - 1.5 * ratio * r ** -2.5
 
-    # Long-distance phonon-tail branch.
+    # Long-distance phonon-tail branch (product or Astrakharchik sum form).
     Lr = L - r
-    up_long = gt.c3 / r ** 2 - gt.c3 / Lr ** 2
-    upp_long = -2.0 * gt.c3 / r ** 3 - 2.0 * gt.c3 / Lr ** 3
+    if gt.tail_form == "sum":
+        er = cp.exp(-gt.c3 / r)
+        elr = cp.exp(-gt.c3 / Lr)
+        g = er + elr
+        gp = (gt.c3 / r ** 2) * er - (gt.c3 / Lr ** 2) * elr
+        gpp = gt.c3 * er * (-2.0 / r ** 3 + gt.c3 / r ** 4) \
+            - gt.c3 * elr * (2.0 / Lr ** 3 - gt.c3 / Lr ** 4)
+        up_long = gp / g
+        upp_long = gpp / g - up_long * up_long
+    else:
+        up_long = gt.c3 / r ** 2 - gt.c3 / Lr ** 2
+        upp_long = -2.0 * gt.c3 / r ** 3 - 2.0 * gt.c3 / Lr ** 3
 
     is_short = r < gt.match_distance
     up = cp.where(is_short, up_short, up_long)
@@ -122,8 +135,9 @@ def _eval_chunk(pos: cp.ndarray, gt: _GPUTrial) -> tuple[cp.ndarray, cp.ndarray]
     gradient = cp.sum(coeff[..., None] * d, axis=2)      # (B,N,2)
     laplacian = cp.sum(upp + coeff, axis=2)              # (B,N)
 
-    # Potential includes ALL off-diagonal pairs (no L/2 cutoff), matching CPU.
-    off = ~eye
+    # Potential: ALL off-diagonal pairs (no L/2 cutoff, matching CPU) by default;
+    # with pot_half_box only pairs r < L/2 (the paper's cut+tail scheme, Eq. (2)).
+    off = (~eye) & (r < gt.half_length) if gt.pot_half_box else ~eye
     inv_r3 = cp.where(off, r_safe ** -3.0, 0.0)
     potential = 0.5 * cp.sum(inv_r3, axis=(1, 2))        # (B,)
 
@@ -214,9 +228,16 @@ def run_dmc_gpu(
     initial_walkers=None,
     chunk: int | None = None,
     progress_every: int = 0,
+    potential_cutoff: str = "none",
 ) -> DMCResult:
-    """GPU port of :func:`dipoles2d.dmc.run_dmc` (same algorithm and output)."""
+    """GPU port of :func:`dipoles2d.dmc.run_dmc` (same algorithm and output).
 
+    ``potential_cutoff="half_box"`` truncates the 1/r^3 sum at r < L/2 so that the
+    analytic tail (integral from L/2, Eq. (2) of the paper) is the exact complement.
+    """
+
+    if potential_cutoff not in ("none", "half_box"):
+        raise ValueError("potential_cutoff must be 'none' or 'half_box'.")
     if settings.walkers <= 0:
         raise ValueError("settings.walkers must be positive.")
     if settings.steps <= settings.equilibration:
@@ -227,6 +248,8 @@ def run_dmc_gpu(
         raise ValueError("time_step must be positive.")
 
     gt = _to_gpu_trial(trial)
+    if potential_cutoff == "half_box":
+        gt = replace(gt, pot_half_box=True)
     rng = cp.random.default_rng(settings.seed)
 
     if chunk is None:

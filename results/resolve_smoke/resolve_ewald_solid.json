@@ -1,0 +1,57 @@
+{
+  "backend": "gpu",
+  "block_energies": [
+    22852.060805970123,
+    22850.448875198745,
+    22878.429269419914,
+    22852.090757150967,
+    22882.85749707641,
+    22890.954859192207,
+    22864.58353191454,
+    22844.364053415513,
+    22887.79968009343,
+    22873.90095418119,
+    22804.046249125226,
+    22852.04220167227,
+    22885.89072567137,
+    22883.065295232496,
+    22906.177049015787,
+    22868.672229943746,
+    22820.688532228236,
+    22889.560417180848,
+    22871.065423982334,
+    22884.97080754959
+  ],
+  "config_path": "gpu_work/smoke/resolve_ewald_solid.yaml",
+  "density": 256.0,
+  "dmc_seconds": 8.983736038208008,
+  "energy_raw": 22867.183460760745,
+  "energy_stderr": 5.620880681287605,
+  "energy_tail_corrected": 22867.183460760745,
+  "ess_mean": 245.4691614944341,
+  "ewald": {
+    "eta_scale": 6.0,
+    "g_shells": 8
+  },
+  "interaction": "ewald_1_over_r3",
+  "n_blocks": 20,
+  "n_particles": 56,
+  "name": "resolve_smoke_ewald_solid_x256_N56",
+  "opt": {
+    "alpha": 1330.2150202128976,
+    "match_distance_fraction_job": 0.3
+  },
+  "opt_seconds": 3.67376708984375,
+  "phase": "solid",
+  "pipeline": "resolve-ewald",
+  "settings": {
+    "block_size": 50,
+    "equilibration": 500,
+    "max_log_weight": 35.0,
+    "seed": 7,
+    "steps": 1500,
+    "time_step": 1.07e-05,
+    "walkers": 256
+  },
+  "tail_correction": 0.0
+}

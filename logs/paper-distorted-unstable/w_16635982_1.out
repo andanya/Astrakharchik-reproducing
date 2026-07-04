@@ -1,0 +1,183 @@
+[Mon Jun 29 01:18:55 AM EDT 2026] paper-distorted worker 1 on a1124u28n01.mghpcc.ycrc.yale.edu
+NVIDIA H200, 9.0
+[Mon Jun 29 01:18:55 AM EDT 2026] paper-distorted worker 1 -> gas_x128_N64
+  step 0/24000 E/N=7262.68 E_T/N=7256.98 pop=1029
+  step 8000/24000 E/N=7388.22 E_T/N=7393.32 pop=1019
+  step 16000/24000 E/N=7384.85 E_T/N=7388.14 pop=1012
+gas_x128_N64: E/N=7392.8448 +/- 0.38  tail(pure-g2)=1143.2 (g2=1 ref 1137.4)  tail-corrected=8536.0651  pop~1025  [opt 13s + dmc 131s]
+[Mon Jun 29 01:21:22 AM EDT 2026] paper-distorted worker 1 -> gas_x128_N144
+  step 0/24000 E/N=7623.03 E_T/N=7620.54 pop=1017
+  step 8000/24000 E/N=7732.45 E_T/N=7727.7 pop=1060
+  step 16000/24000 E/N=7749.71 E_T/N=7750.7 pop=846
+gas_x128_N144: E/N=7742.1445 +/- 0.39  tail(pure-g2)=755.2 (g2=1 ref 758.3)  tail-corrected=8497.3634  pop~1028  [opt 13s + dmc 563s]
+[Mon Jun 29 01:30:59 AM EDT 2026] paper-distorted worker 1 -> gas_x128_N256
+  step 0/24000 E/N=7793 E_T/N=7791.1 pop=1024
+  step 8000/24000 E/N=7922.23 E_T/N=7921.48 pop=1038
+  step 16000/24000 E/N=7903.82 E_T/N=7900.05 pop=1107
+gas_x128_N256: E/N=7920.0407 +/- 0.38  tail(pure-g2)=563.4 (g2=1 ref 568.7)  tail-corrected=8483.4525  pop~1035  [opt 13s + dmc 1731s]
+[Mon Jun 29 02:00:04 AM EDT 2026] paper-distorted worker 1 -> solid_x128_N64
+  step 0/24000 E/N=7884.65 E_T/N=7935.37 pop=1057
+  step 8000/24000 E/N=7292.85 E_T/N=7296.36 pop=1073
+  step 16000/24000 E/N=7291.43 E_T/N=7282.05 pop=1005
+solid_x128_N64: E/N=7290.1547 +/- 0.78  tail(pure-g2)=1237.7 (g2=1 ref 1137.4)  tail-corrected=8527.8506  pop~1017  [opt 10s + dmc 132s]
+[Mon Jun 29 02:02:27 AM EDT 2026] paper-distorted worker 1 -> solid_x128_N144
+  step 0/24000 E/N=8273.52 E_T/N=8327.79 pop=1112
+  step 8000/24000 E/N=7686.68 E_T/N=7692.42 pop=1044
+  step 16000/24000 E/N=7693.23 E_T/N=7687.67 pop=1208
+solid_x128_N144: E/N=7692.8112 +/- 0.4  tail(pure-g2)=818.3 (g2=1 ref 758.3)  tail-corrected=8511.1554  pop~1024  [opt 10s + dmc 569s]
+[Mon Jun 29 02:12:07 AM EDT 2026] paper-distorted worker 1 -> solid_x128_N256
+  step 0/24000 E/N=8466.43 E_T/N=8506.26 pop=1121
+  step 8000/24000 E/N=7900.04 E_T/N=7895.68 pop=1264
+  step 16000/24000 E/N=7908.49 E_T/N=7916.8 pop=979
+solid_x128_N256: E/N=7908.9859 +/- 0.36  tail(pure-g2)=610.1 (g2=1 ref 568.7)  tail-corrected=8519.0734  pop~1035  [opt 10s + dmc 1760s]
+[Mon Jun 29 02:41:38 AM EDT 2026] paper-distorted worker 1 -> gas_x196_N64
+  step 0/24000 E/N=13410.8 E_T/N=13400.1 pop=1027
+  step 8000/24000 E/N=13630.1 E_T/N=13633.3 pop=925
+  step 16000/24000 E/N=13619.7 E_T/N=13619 pop=1026
+gas_x196_N64: E/N=13628.535 +/- 0.64  tail(pure-g2)=2163.5 (g2=1 ref 2155.1)  tail-corrected=15792.015  pop~1027  [opt 13s + dmc 131s]
+[Mon Jun 29 02:44:03 AM EDT 2026] paper-distorted worker 1 -> gas_x196_N144
+  step 0/24000 E/N=14089.2 E_T/N=14084.4 pop=1017
+  step 8000/24000 E/N=14299.3 E_T/N=14296.6 pop=896
+  step 16000/24000 E/N=14324.8 E_T/N=14325.5 pop=900
+gas_x196_N144: E/N=14294.387 +/- 0.83  tail(pure-g2)=1427.5 (g2=1 ref 1436.8)  tail-corrected=15721.872  pop~1029  [opt 13s + dmc 564s]
+[Mon Jun 29 02:53:41 AM EDT 2026] paper-distorted worker 1 -> gas_x196_N256
+  step 0/24000 E/N=14411.5 E_T/N=14407.8 pop=1024
+  step 8000/24000 E/N=14638.2 E_T/N=14640.2 pop=831
+  step 16000/24000 E/N=14603.8 E_T/N=14605.5 pop=1259
+gas_x196_N256: E/N=14631.25 +/- 0.84  tail(pure-g2)=1065.2 (g2=1 ref 1077.6)  tail-corrected=15696.432  pop~1031  [opt 13s + dmc 1726s]
+[Mon Jun 29 03:22:41 AM EDT 2026] paper-distorted worker 1 -> solid_x196_N64
+  step 0/24000 E/N=14246.2 E_T/N=14335.5 pop=1064
+  step 8000/24000 E/N=13400.2 E_T/N=13410.4 pop=1082
+  step 16000/24000 E/N=13428.8 E_T/N=13447.4 pop=840
+solid_x196_N64: E/N=13417.734 +/- 0.84  tail(pure-g2)=2348.6 (g2=1 ref 2155.1)  tail-corrected=15766.327  pop~1003  [opt 10s + dmc 130s]
+[Mon Jun 29 03:25:03 AM EDT 2026] paper-distorted worker 1 -> solid_x196_N144
+  step 0/24000 E/N=15003.5 E_T/N=15069.2 pop=1079
+  step 8000/24000 E/N=14180.2 E_T/N=14174.5 pop=1002
+  step 16000/24000 E/N=14183.8 E_T/N=14192 pop=1037
+solid_x196_N144: E/N=14187.618 +/- 0.85  tail(pure-g2)=1550.9 (g2=1 ref 1436.8)  tail-corrected=15738.563  pop~1022  [opt 10s + dmc 568s]
+[Mon Jun 29 03:34:42 AM EDT 2026] paper-distorted worker 1 -> solid_x196_N256
+  step 0/24000 E/N=15357.3 E_T/N=15405.1 pop=1088
+  step 8000/24000 E/N=14579.9 E_T/N=14585.3 pop=1067
+  step 16000/24000 E/N=14591.9 E_T/N=14592.6 pop=747
+solid_x196_N256: E/N=14573.451 +/- 0.8  tail(pure-g2)=1157.0 (g2=1 ref 1077.6)  tail-corrected=15730.464  pop~1028  [opt 11s + dmc 1747s]
+[Mon Jun 29 04:04:00 AM EDT 2026] paper-distorted worker 1 -> gas_x256_N64
+  step 0/24000 E/N=19718.1 E_T/N=19703.6 pop=1028
+  step 8000/24000 E/N=20027.9 E_T/N=20033.4 pop=1052
+  step 16000/24000 E/N=20047.7 E_T/N=20040.5 pop=935
+gas_x256_N64: E/N=20021.315 +/- 0.96  tail(pure-g2)=3226.3 (g2=1 ref 3217.0)  tail-corrected=23247.624  pop~1026  [opt 13s + dmc 131s]
+[Mon Jun 29 04:06:24 AM EDT 2026] paper-distorted worker 1 -> gas_x256_N144
+  step 0/24000 E/N=20728.9 E_T/N=20721.9 pop=1017
+  step 8000/24000 E/N=21007.9 E_T/N=21013.9 pop=1098
+  step 16000/24000 E/N=21037.2 E_T/N=21032.8 pop=931
+gas_x256_N144: E/N=21013.255 +/- 1.2  tail(pure-g2)=2129.0 (g2=1 ref 2144.7)  tail-corrected=23142.266  pop~1028  [opt 13s + dmc 564s]
+[Mon Jun 29 04:16:02 AM EDT 2026] paper-distorted worker 1 -> gas_x256_N256
+  step 0/24000 E/N=21210.1 E_T/N=21205 pop=1023
+  step 8000/24000 E/N=21531.3 E_T/N=21534.5 pop=957
+  step 16000/24000 E/N=21538.5 E_T/N=21533 pop=942
+gas_x256_N256: E/N=21520.626 +/- 1.4  tail(pure-g2)=1586.3 (g2=1 ref 1608.5)  tail-corrected=23106.897  pop~1030  [opt 13s + dmc 1726s]
+[Mon Jun 29 04:45:02 AM EDT 2026] paper-distorted worker 1 -> solid_x256_N64
+  step 0/24000 E/N=20734.1 E_T/N=20833.4 pop=1055
+  step 8000/24000 E/N=19773.7 E_T/N=19775.1 pop=937
+  step 16000/24000 E/N=19734.7 E_T/N=19749.9 pop=889
+solid_x256_N64: E/N=19731.061 +/- 1.4  tail(pure-g2)=3513.0 (g2=1 ref 3217.0)  tail-corrected=23244.095  pop~1012  [opt 10s + dmc 131s]
+[Mon Jun 29 04:47:24 AM EDT 2026] paper-distorted worker 1 -> solid_x256_N144
+  step 0/24000 E/N=21843.9 E_T/N=21917.2 pop=1064
+  step 8000/24000 E/N=20823.6 E_T/N=20828.1 pop=1039
+  step 16000/24000 E/N=20823.5 E_T/N=20839.2 pop=1168
+solid_x256_N144: E/N=20844.687 +/- 1.3  tail(pure-g2)=2320.9 (g2=1 ref 2144.7)  tail-corrected=23165.558  pop~1024  [opt 10s + dmc 567s]
+[Mon Jun 29 04:57:03 AM EDT 2026] paper-distorted worker 1 -> solid_x256_N256
+  step 0/24000 E/N=22364.3 E_T/N=22417 pop=1071
+  step 8000/24000 E/N=21406.9 E_T/N=21404.3 pop=1153
+  step 16000/24000 E/N=21402.8 E_T/N=21404.1 pop=936
+solid_x256_N256: E/N=21405.881 +/- 1  tail(pure-g2)=1728.2 (g2=1 ref 1608.5)  tail-corrected=23134.072  pop~1028  [opt 10s + dmc 1746s]
+[Mon Jun 29 05:26:21 AM EDT 2026] paper-distorted worker 1 -> gas_x320_N64
+  step 0/24000 E/N=27229.9 E_T/N=27211.4 pop=1024
+  step 8000/24000 E/N=27636.6 E_T/N=27650.3 pop=1050
+  step 16000/24000 E/N=27626.2 E_T/N=27609 pop=1056
+gas_x320_N64: E/N=27625.6 +/- 1.5  tail(pure-g2)=4503.2 (g2=1 ref 4495.9)  tail-corrected=32128.763  pop~1026  [opt 13s + dmc 131s]
+[Mon Jun 29 05:28:45 AM EDT 2026] paper-distorted worker 1 -> gas_x320_N144
+  step 0/24000 E/N=28639.5 E_T/N=28629.9 pop=1017
+  step 8000/24000 E/N=29010 E_T/N=28986.7 pop=1053
+  step 16000/24000 E/N=29036.7 E_T/N=29033.1 pop=1008
+gas_x320_N144: E/N=29015.249 +/- 1.9  tail(pure-g2)=2970.3 (g2=1 ref 2997.3)  tail-corrected=31985.544  pop~1030  [opt 13s + dmc 564s]
+[Mon Jun 29 05:38:23 AM EDT 2026] paper-distorted worker 1 -> gas_x320_N256
+  step 0/24000 E/N=29312.2 E_T/N=29305.2 pop=1023
+  step 8000/24000 E/N=29731.4 E_T/N=29733.5 pop=1119
+  step 16000/24000 E/N=29758.8 E_T/N=29756.6 pop=965
+gas_x320_N256: E/N=29724.827 +/- 1.8  tail(pure-g2)=2217.1 (g2=1 ref 2247.9)  tail-corrected=31941.878  pop~1032  [opt 13s + dmc 1727s]
+[Mon Jun 29 06:07:24 AM EDT 2026] paper-distorted worker 1 -> solid_x320_N64
+  step 0/24000 E/N=28410.5 E_T/N=28517.7 pop=1050
+  step 8000/24000 E/N=27295.5 E_T/N=27275.4 pop=980
+  step 16000/24000 E/N=27210.2 E_T/N=27196.4 pop=1090
+solid_x320_N64: E/N=27250.199 +/- 1.5  tail(pure-g2)=4923.2 (g2=1 ref 4495.9)  tail-corrected=32173.351  pop~1019  [opt 10s + dmc 132s]
+[Mon Jun 29 06:09:46 AM EDT 2026] paper-distorted worker 1 -> solid_x320_N144
+  step 0/24000 E/N=29941.3 E_T/N=30020.4 pop=1055
+  step 8000/24000 E/N=28712.5 E_T/N=28693.3 pop=1290
+  step 16000/24000 E/N=28779.8 E_T/N=28792.1 pop=892
+solid_x320_N144: E/N=28773.851 +/- 1.6  tail(pure-g2)=3244.2 (g2=1 ref 2997.3)  tail-corrected=32018.074  pop~1027  [opt 10s + dmc 569s]
+[Mon Jun 29 06:19:26 AM EDT 2026] paper-distorted worker 1 -> solid_x320_N256
+  step 0/24000 E/N=30659.7 E_T/N=30716.4 pop=1068
+  step 8000/24000 E/N=29526.6 E_T/N=29538.2 pop=956
+  step 16000/24000 E/N=29568.4 E_T/N=29543.2 pop=968
+solid_x320_N256: E/N=29541.954 +/- 1.4  tail(pure-g2)=2418.6 (g2=1 ref 2247.9)  tail-corrected=31960.545  pop~1030  [opt 10s + dmc 1746s]
+[Mon Jun 29 06:48:44 AM EDT 2026] paper-distorted worker 1 -> gas_x384_N64
+  step 0/24000 E/N=35430.7 E_T/N=35399.3 pop=1027
+  step 8000/24000 E/N=35920.6 E_T/N=35930.8 pop=960
+  step 16000/24000 E/N=35942.6 E_T/N=35966.2 pop=1006
+gas_x384_N64: E/N=35954.954 +/- 2.1  tail(pure-g2)=5915.2 (g2=1 ref 5910.0)  tail-corrected=41870.164  pop~1025  [opt 13s + dmc 131s]
+[Mon Jun 29 06:51:09 AM EDT 2026] paper-distorted worker 1 -> gas_x384_N144
+  step 0/24000 E/N=37282.5 E_T/N=37267.5 pop=1021
+  step 8000/24000 E/N=37765 E_T/N=37759.6 pop=1205
+  step 16000/24000 E/N=37774.5 E_T/N=37795.3 pop=872
+gas_x384_N144: E/N=37785.158 +/- 2.3  tail(pure-g2)=3903.3 (g2=1 ref 3940.0)  tail-corrected=41688.426  pop~1027  [opt 13s + dmc 563s]
+[Mon Jun 29 07:00:45 AM EDT 2026] paper-distorted worker 1 -> gas_x384_N256
+  step 0/24000 E/N=38164.6 E_T/N=38152.9 pop=1027
+  step 8000/24000 E/N=38691.3 E_T/N=38698.4 pop=1172
+  step 16000/24000 E/N=38705.9 E_T/N=38697.8 pop=990
+gas_x384_N256: E/N=38719.941 +/- 2.1  tail(pure-g2)=2913.7 (g2=1 ref 2955.0)  tail-corrected=41633.666  pop~1028  [opt 13s + dmc 1722s]
+[Mon Jun 29 07:29:41 AM EDT 2026] paper-distorted worker 1 -> solid_x384_N64
+  step 0/24000 E/N=36783.3 E_T/N=36896.1 pop=1046
+  step 8000/24000 E/N=35446.7 E_T/N=35448.4 pop=1055
+  step 16000/24000 E/N=35414.2 E_T/N=35402.1 pop=1102
+solid_x384_N64: E/N=35486.428 +/- 2.5  tail(pure-g2)=6486.4 (g2=1 ref 5910.0)  tail-corrected=41972.806  pop~1022  [opt 10s + dmc 132s]
+[Mon Jun 29 07:32:05 AM EDT 2026] paper-distorted worker 1 -> solid_x384_N144
+  step 0/24000 E/N=38774.9 E_T/N=38858.9 pop=1049
+  step 8000/24000 E/N=37484.1 E_T/N=37518.8 pop=880
+  step 16000/24000 E/N=37512.8 E_T/N=37523.1 pop=868
+solid_x384_N144: E/N=37462.543 +/- 2.1  tail(pure-g2)=4268.4 (g2=1 ref 3940.0)  tail-corrected=41730.908  pop~1028  [opt 10s + dmc 568s]
+[Mon Jun 29 07:41:45 AM EDT 2026] paper-distorted worker 1 -> solid_x384_N256
+  step 0/24000 E/N=39712.5 E_T/N=39772.5 pop=1059
+  step 8000/24000 E/N=38465.2 E_T/N=38498.3 pop=887
+  step 16000/24000 E/N=38502.4 E_T/N=38506.4 pop=829
+solid_x384_N256: E/N=38456.951 +/- 1.6  tail(pure-g2)=3179.3 (g2=1 ref 2955.0)  tail-corrected=41636.223  pop~1029  [opt 10s + dmc 1745s]
+[Mon Jun 29 08:11:01 AM EDT 2026] paper-distorted worker 1 -> gas_x512_N64
+  step 0/24000 E/N=53836.1 E_T/N=53804.7 pop=1026
+  step 8000/24000 E/N=54593.6 E_T/N=54596.8 pop=923
+  step 16000/24000 E/N=54544.9 E_T/N=54591 pop=948
+gas_x512_N64: E/N=54537.087 +/- 3.4  tail(pure-g2)=9092.9 (g2=1 ref 9099.0)  tail-corrected=63630.009  pop~1026  [opt 13s + dmc 131s]
+[Mon Jun 29 08:13:25 AM EDT 2026] paper-distorted worker 1 -> gas_x512_N144
+  step 0/24000 E/N=56679.5 E_T/N=56661.9 pop=1017
+  step 8000/24000 E/N=57357.2 E_T/N=57340 pop=1077
+  step 16000/24000 E/N=57376.6 E_T/N=57390.9 pop=1086
+gas_x512_N144: E/N=57351.208 +/- 4  tail(pure-g2)=5993.4 (g2=1 ref 6066.0)  tail-corrected=63344.629  pop~1027  [opt 13s + dmc 562s]
+[Mon Jun 29 08:23:01 AM EDT 2026] paper-distorted worker 1 -> gas_x512_N256
+  step 0/24000 E/N=58042.5 E_T/N=58029.1 pop=1025
+  step 8000/24000 E/N=58804.7 E_T/N=58807.4 pop=974
+  step 16000/24000 E/N=58689.1 E_T/N=58673.8 pop=1282
+gas_x512_N256: E/N=58790.301 +/- 3.5  tail(pure-g2)=4476.8 (g2=1 ref 4549.5)  tail-corrected=63267.151  pop~1030  [opt 13s + dmc 1724s]
+[Mon Jun 29 08:52:00 AM EDT 2026] paper-distorted worker 1 -> solid_x512_N64
+  step 0/24000 E/N=55376 E_T/N=55495.6 pop=1044
+  step 8000/24000 E/N=53923.2 E_T/N=53873.4 pop=917
+  step 16000/24000 E/N=53912.8 E_T/N=53899 pop=986
+solid_x512_N64: E/N=53875.704 +/- 3.1  tail(pure-g2)=10032.8 (g2=1 ref 9099.0)  tail-corrected=63908.459  pop~1024  [opt 10s + dmc 132s]
+[Mon Jun 29 08:54:23 AM EDT 2026] paper-distorted worker 1 -> solid_x512_N144
+  step 0/24000 E/N=58400.5 E_T/N=58488.9 pop=1047
+  step 8000/24000 E/N=56881.7 E_T/N=56881.4 pop=986
+  step 16000/24000 E/N=56747.9 E_T/N=56739.1 pop=1139
+solid_x512_N144: E/N=56850.643 +/- 2.8  tail(pure-g2)=6580.0 (g2=1 ref 6066.0)  tail-corrected=63430.685  pop~1028  [opt 10s + dmc 569s]
+[Mon Jun 29 09:04:03 AM EDT 2026] paper-distorted worker 1 -> solid_x512_N256
+  step 0/24000 E/N=59830.4 E_T/N=59894 pop=1049
+  step 8000/24000 E/N=58413.1 E_T/N=58403.2 pop=1040
+  step 16000/24000 E/N=58231 E_T/N=58275.2 pop=1330
+solid_x512_N256: E/N=58350.609 +/- 2.9  tail(pure-g2)=4901.1 (g2=1 ref 4549.5)  tail-corrected=63251.749  pop~1031  [opt 10s + dmc 1745s]
+[Mon Jun 29 09:33:20 AM EDT 2026] paper-distorted worker 1 finished; processed 36

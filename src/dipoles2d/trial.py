@@ -34,33 +34,94 @@ class PairJastrow:
 
     box_length: float
     match_distance: float
+    # Long-range phonon tail symmetrization:
+    #   "product" -> f2 = C2 exp(-C3/r - C3/(L-r))      (original implementation)
+    #   "sum"     -> f2 = C2 [exp(-C3/r) + exp(-C3/(L-r))]  (exact Astrakharchik form)
+    tail_form: str = "product"
 
     def __post_init__(self) -> None:
         if self.box_length <= 0.0:
             raise ValueError("box_length must be positive.")
         if not (0.0 < self.match_distance < 0.5 * self.box_length):
             raise ValueError("match_distance must satisfy 0 < Rmatch < L/2.")
+        if self.tail_form not in {"product", "sum"}:
+            raise ValueError("tail_form must be 'product' or 'sum'.")
 
         up_match = float(self._short_derivatives(np.array([self.match_distance]))[0][0])
-        denom = self.match_distance ** -2 - (self.box_length - self.match_distance) ** -2
-        c3 = up_match / denom
-        log_c2 = 4.0 * c3 / self.box_length
-        log_c1 = (
-            log_c2
-            - c3 / self.match_distance
-            - c3 / (self.box_length - self.match_distance)
-            - float(self._short_log(np.array([self.match_distance]))[0])
-        )
+        if self.tail_form == "product":
+            denom = self.match_distance ** -2 - (self.box_length - self.match_distance) ** -2
+            c3 = up_match / denom
+            log_c2 = 4.0 * c3 / self.box_length
+            log_c1 = (
+                log_c2
+                - c3 / self.match_distance
+                - c3 / (self.box_length - self.match_distance)
+                - float(self._short_log(np.array([self.match_distance]))[0])
+            )
+        else:
+            c3, log_c1, log_c2 = self._solve_sum_constants(up_match)
 
         object.__setattr__(self, "c3", float(c3))
         object.__setattr__(self, "log_c2", float(log_c2))
         object.__setattr__(self, "log_c1", float(log_c1))
 
+    # --- Astrakharchik "sum" tail: f2_long = C2 [exp(-C3/r)+exp(-C3/(L-r))] ----
+    def _sum_g(self, r, c3):
+        L = self.box_length
+        return np.exp(-c3 / r) + np.exp(-c3 / (L - r))
+
+    def _sum_gp(self, r, c3):
+        L = self.box_length
+        return (c3 / r**2) * np.exp(-c3 / r) - (c3 / (L - r) ** 2) * np.exp(-c3 / (L - r))
+
+    def _sum_gpp(self, r, c3):
+        L = self.box_length
+        t1 = c3 * np.exp(-c3 / r) * (-2.0 / r**3 + c3 / r**4)
+        t2 = c3 * np.exp(-c3 / (L - r)) * (2.0 / (L - r) ** 3 - c3 / (L - r) ** 4)
+        return t1 - t2
+
+    def _solve_sum_constants(self, up_match: float):
+        """Solve C3 so the log-derivative of f2 is continuous at Rmatch, then fix
+        C1, C2 from continuity of f2 at Rmatch and f2(L/2)=1."""
+
+        from scipy.optimize import brentq
+
+        L = self.box_length
+        Rm = self.match_distance
+
+        def f(c3: float) -> float:  # up_long(Rm;c3) - up_short(Rm)
+            return float(self._sum_gp(np.array([Rm]), c3)[0] /
+                         self._sum_g(np.array([Rm]), c3)[0]) - up_match
+
+        # Scan from small c3 for the first sign change (the physical root).
+        c3_hi = max(50.0 * up_match * Rm * Rm, 50.0)
+        grid = np.geomspace(1e-6, c3_hi, 400)
+        vals = np.array([f(c) for c in grid])
+        roots = np.where(np.signbit(vals[:-1]) != np.signbit(vals[1:]))[0]
+        if roots.size == 0:
+            raise ValueError(
+                f"No C3 root for sum-tail Jastrow (Rmatch/L={Rm/L:.3f}); "
+                "try a different match_distance_fraction."
+            )
+        i = int(roots[0])
+        c3 = float(brentq(f, float(grid[i]), float(grid[i + 1])))
+
+        g_half = float(self._sum_g(np.array([0.5 * L]), c3)[0])
+        log_c2 = -np.log(g_half)                                 # f2(L/2)=1
+        g_rm = float(self._sum_g(np.array([Rm]), c3)[0])
+        log_c1 = (
+            log_c2 + np.log(g_rm)
+            - float(self._short_log(np.array([Rm]))[0])
+        )                                                        # f2 continuous at Rm
+        return c3, float(log_c1), float(log_c2)
+
     @classmethod
-    def from_fraction(cls, box_length: float, fraction: float) -> "PairJastrow":
+    def from_fraction(cls, box_length: float, fraction: float,
+                      tail_form: str = "product") -> "PairJastrow":
         """Create a pair factor with Rmatch = fraction * L."""
 
-        return cls(box_length=box_length, match_distance=fraction * box_length)
+        return cls(box_length=box_length, match_distance=fraction * box_length,
+                   tail_form=tail_form)
 
     def log_value(self, r: Array | float) -> Array:
         r_arr = _asarray_1d(r)
@@ -118,11 +179,20 @@ class PairJastrow:
         return up, upp
 
     def _long_log(self, r: Array) -> Array:
-        return self.log_c2 - self.c3 / r - self.c3 / (self.box_length - r)
+        if self.tail_form == "product":
+            return self.log_c2 - self.c3 / r - self.c3 / (self.box_length - r)
+        return self.log_c2 + np.log(self._sum_g(r, self.c3))
 
     def _long_derivatives(self, r: Array) -> tuple[Array, Array]:
-        up = self.c3 / r**2 - self.c3 / (self.box_length - r) ** 2
-        upp = -2.0 * self.c3 / r**3 - 2.0 * self.c3 / (self.box_length - r) ** 3
+        if self.tail_form == "product":
+            up = self.c3 / r**2 - self.c3 / (self.box_length - r) ** 2
+            upp = -2.0 * self.c3 / r**3 - 2.0 * self.c3 / (self.box_length - r) ** 3
+            return up, upp
+        g = self._sum_g(r, self.c3)
+        gp = self._sum_gp(r, self.c3)
+        gpp = self._sum_gpp(r, self.c3)
+        up = gp / g
+        upp = gpp / g - up * up
         return up, upp
 
 
@@ -238,8 +308,10 @@ def make_trial(
     match_distance_fraction: float,
     alpha: float = 0.0,
     sites: Array | None = None,
+    tail_form: str = "product",
 ) -> TrialWavefunction:
     """Construct the paper's guiding wave function from config values."""
 
-    pair = PairJastrow.from_fraction(box.cutoff_length, match_distance_fraction)
+    pair = PairJastrow.from_fraction(box.cutoff_length, match_distance_fraction,
+                                     tail_form=tail_form)
     return TrialWavefunction(box=box, pair=pair, phase=phase, alpha=alpha, sites=sites)

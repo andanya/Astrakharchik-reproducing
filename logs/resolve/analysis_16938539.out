@@ -1,0 +1,26 @@
+[Fri Jul  3 10:00:33 PM EDT 2026] resolve analysis (92 merged Ewald JSONs)
+critical n r0^2 = 301.581 +/- 1.6
+analyze (cut) failed (transition fit needs >1 density; E(N) csv is the point)
+=== transition (resolve, merged Ewald) ===
+{
+  "ci68": [
+    300.03097339434606,
+    303.19252464621894
+  ],
+  "ci95": [
+    298.51478159541693,
+    304.77752190379726
+  ],
+  "critical_density": 301.5805767425118,
+  "gas_params": [
+    4.493480647087124,
+    4.506186786850105,
+    0.12534183189717948
+  ],
+  "solid_params": [
+    4.3463260757551225,
+    5.076955875721316,
+    3.1983185062031594
+  ],
+  "stderr": 1.5798549308372403
+}

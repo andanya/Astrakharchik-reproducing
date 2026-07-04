@@ -1,0 +1,16 @@
+# Astrakharchik et al. PRL 98, 060405 (2007), Fig. 1 INSET, digitized from the
+# arXiv source vector EPS (cond-mat/0608246, E.eps rendered at 300 dpi;
+# axis calibration from tick marks; marker centers to ~±0.5 px ~ ±2 in E/N).
+# Solid phase, dimensionless density x = n r0^2 = 256.
+# Their E(N) = E_DMC + E_tail(Eq. 2), i.e. the cut-at-L/2 + tail scheme
+# (to be overlaid with results/gpu_resolve-cut/cut_solid_x256_N*.json).
+# N values inferred from 1/N pixel positions; match near-square triangular
+# cells (5,6)=30, (7,8)=56, (9,10)=90, (16,18)=288, largest ~990-1020.
+# The dashed extrapolation line (E_th) sits at 23106.5.
+N,inv_N_digitized,E_per_N,err_bar_half
+30,0.03333,22905.7,6.5
+56,0.01785,22974.0,13.0
+90,0.01110,22998.1,4.5
+288,0.00347,23040.0,13.0
+990,0.00101,23070.4,5.0
+# E_th (dashed line): 23106.5

@@ -1,0 +1,30 @@
+name: solid_x384_N56
+phase: solid
+density: 384.0
+lattice_shape:
+- 7
+- 8
+dmc:
+  walkers: 1024
+  steps: 24000
+  equilibration: 6000
+  block_size: 180
+  time_step: 5.819144e-06
+  seed: 20270601
+  max_log_weight: 35.0
+varopt:
+  tail_form: product
+  rmatch_fractions:
+  - 0.15
+  - 0.2
+  - 0.25
+  - 0.3
+  - 0.35
+  alpha_coeffs:
+  - 6.0
+  vmc:
+    walkers: 512
+    sweeps: 1200
+    burn_in: 400
+    measure_every: 5
+    seed: 12345

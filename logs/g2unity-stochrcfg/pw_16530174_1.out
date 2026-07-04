@@ -1,0 +1,93 @@
+[Sat Jun 27 07:13:04 PM EDT 2026] paper worker 1 on a1126u28n01.mghpcc.ycrc.yale.edu
+NVIDIA H200, 9.0
+[Sat Jun 27 07:13:04 PM EDT 2026] paper worker 1 -> gas_x128_N64
+  step 0/24000 E/N=7262.33 Eref=7257.34 ess=1022
+  step 8000/24000 E/N=7397.88 Eref=7397.37 ess=1012
+  step 16000/24000 E/N=7395.54 Eref=7396.72 ess=1012
+gas_x128_N64: opt[frac_job=0.25 alpha=0]  DMC E/N=7396.4331 +/- 0.29, tail-corrected=8533.8111  [opt 14s + dmc 109s]
+[Sat Jun 27 07:15:13 PM EDT 2026] paper worker 1 -> gas_x128_N144
+  step 0/24000 E/N=7623.23 Eref=7620.29 ess=1021
+  step 8000/24000 E/N=7739.33 Eref=7736.43 ess=1000
+  step 16000/24000 E/N=7740.22 Eref=7736.53 ess=1001
+gas_x128_N144: opt[frac_job=0.167 alpha=0]  DMC E/N=7743.3927 +/- 0.35, tail-corrected=8501.6447  [opt 13s + dmc 489s]
+[Sat Jun 27 07:23:36 PM EDT 2026] paper worker 1 -> solid_x128_N56
+  step 0/24000 E/N=7774.81 Eref=7820.43 ess=1016
+  step 8000/24000 E/N=7311.15 Eref=7324.6 ess=989
+  step 16000/24000 E/N=7321.86 Eref=7309.13 ess=991
+solid_x128_N56: opt[frac_job=0.3 alpha=665.1]  DMC E/N=7327.0776 +/- 0.95, tail-corrected=8542.9858  [opt 11s + dmc 88s]
+[Sat Jun 27 07:25:16 PM EDT 2026] paper worker 1 -> solid_x128_N120
+  step 0/24000 E/N=8166.61 Eref=8218.9 ess=1006
+  step 8000/24000 E/N=7685.45 Eref=7677.39 ess=962
+  step 16000/24000 E/N=7676.04 Eref=7687.46 ess=940
+solid_x128_N120: opt[frac_job=0.208 alpha=665.1]  DMC E/N=7688.0415 +/- 0.68, tail-corrected=8518.665  [opt 10s + dmc 346s]
+[Sat Jun 27 07:31:14 PM EDT 2026] paper worker 1 -> solid_x128_N224
+  step 0/24000 E/N=8377.14 Eref=8414.54 ess=1004
+  step 8000/24000 E/N=7920.93 Eref=7918.79 ess=961
+  step 16000/24000 E/N=7926.32 Eref=7914.89 ess=965
+solid_x128_N224: opt[frac_job=0.15 alpha=665.1]  DMC E/N=7911.1296 +/- 0.64, tail-corrected=8519.0837  [opt 11s + dmc 1160s]
+[Sat Jun 27 07:50:46 PM EDT 2026] paper worker 1 -> gas_x196_N256
+  step 0/24000 E/N=14411.1 Eref=14407.8 ess=1021
+  step 8000/24000 E/N=14634.7 Eref=14634 ess=1006
+  step 16000/24000 E/N=14646.2 Eref=14641.8 ess=1007
+gas_x196_N256: opt[frac_job=0.125 alpha=0]  DMC E/N=14632.469 +/- 0.71, tail-corrected=15710.035  [opt 13s + dmc 1506s]
+[Sat Jun 27 08:16:06 PM EDT 2026] paper worker 1 -> gas_x256_N64
+  step 0/24000 E/N=19720.8 Eref=19704.4 ess=1021
+  step 8000/24000 E/N=20010.9 Eref=20016.6 ess=1005
+  step 16000/24000 E/N=20060.5 Eref=20052 ess=1007
+gas_x256_N64: opt[frac_job=0.25 alpha=0]  DMC E/N=20028.934 +/- 0.83, tail-corrected=23245.924  [opt 13s + dmc 109s]
+[Sat Jun 27 08:18:09 PM EDT 2026] paper worker 1 -> gas_x256_N144
+  step 0/24000 E/N=20729.7 Eref=20721.2 ess=1021
+  step 8000/24000 E/N=21025.4 Eref=21041.8 ess=1005
+  step 16000/24000 E/N=21024.5 Eref=21032.5 ess=1007
+gas_x256_N144: opt[frac_job=0.167 alpha=0]  DMC E/N=21021.892 +/- 0.97, tail-corrected=23166.552  [opt 13s + dmc 489s]
+[Sat Jun 27 08:26:32 PM EDT 2026] paper worker 1 -> solid_x256_N56
+  step 0/24000 E/N=20450.4 Eref=20536.6 ess=1011
+  step 8000/24000 E/N=19772 Eref=19746.6 ess=984
+  step 16000/24000 E/N=19771.6 Eref=19704.5 ess=987
+solid_x256_N56: opt[frac_job=0.3 alpha=1330]  DMC E/N=19747.545 +/- 1.2, tail-corrected=23186.653  [opt 10s + dmc 87s]
+[Sat Jun 27 08:28:11 PM EDT 2026] paper worker 1 -> solid_x256_N120
+  step 0/24000 E/N=21560.1 Eref=21633.7 ess=1010
+  step 8000/24000 E/N=20776.1 Eref=20759.6 ess=986
+  step 16000/24000 E/N=20768.2 Eref=20792 ess=979
+solid_x256_N120: opt[frac_job=0.208 alpha=1330]  DMC E/N=20785.083 +/- 1.4, tail-corrected=23134.441  [opt 10s + dmc 346s]
+[Sat Jun 27 08:34:09 PM EDT 2026] paper worker 1 -> solid_x256_N224
+  step 0/24000 E/N=22138.3 Eref=22188.6 ess=1010
+  step 8000/24000 E/N=21380.1 Eref=21396.9 ess=987
+  step 16000/24000 E/N=21382.1 Eref=21362.1 ess=993
+solid_x256_N224: opt[frac_job=0.15 alpha=1330]  DMC E/N=21392.139 +/- 1.4, tail-corrected=23111.693  [opt 10s + dmc 1159s]
+[Sat Jun 27 08:53:40 PM EDT 2026] paper worker 1 -> gas_x320_N256
+  step 0/24000 E/N=29312.2 Eref=29305.1 ess=1021
+  step 8000/24000 E/N=29694.6 Eref=29701.9 ess=1008
+  step 16000/24000 E/N=29731.9 Eref=29738.1 ess=1012
+gas_x320_N256: opt[frac_job=0.125 alpha=0]  DMC E/N=29723.682 +/- 1.9, tail-corrected=31971.622  [opt 13s + dmc 1506s]
+[Sat Jun 27 09:19:01 PM EDT 2026] paper worker 1 -> gas_x384_N64
+  step 0/24000 E/N=35426.2 Eref=35399.9 ess=1021
+  step 8000/24000 E/N=35962.2 Eref=35961 ess=1011
+  step 16000/24000 E/N=36001.3 Eref=35974.6 ess=1009
+gas_x384_N64: opt[frac_job=0.35 alpha=0]  DMC E/N=35967.32 +/- 1.6, tail-corrected=41877.309  [opt 13s + dmc 109s]
+[Sat Jun 27 09:21:04 PM EDT 2026] paper worker 1 -> gas_x384_N144
+  step 0/24000 E/N=37283.8 Eref=37267 ess=1021
+  step 8000/24000 E/N=37793 Eref=37781.6 ess=1011
+  step 16000/24000 E/N=37732.6 Eref=37696.5 ess=1011
+gas_x384_N144: opt[frac_job=0.233 alpha=0]  DMC E/N=37790.024 +/- 2.2, tail-corrected=41730.017  [opt 13s + dmc 489s]
+[Sat Jun 27 09:29:28 PM EDT 2026] paper worker 1 -> solid_x384_N56
+  step 0/24000 E/N=36285.4 Eref=36375.2 ess=1014
+  step 8000/24000 E/N=35410.6 Eref=35435.4 ess=990
+  step 16000/24000 E/N=35416.8 Eref=35390 ess=995
+solid_x384_N56: opt[frac_job=0.3 alpha=1995]  DMC E/N=35430.189 +/- 1.9, tail-corrected=41748.234  [opt 10s + dmc 87s]
+[Sat Jun 27 09:31:07 PM EDT 2026] paper worker 1 -> solid_x384_N120
+  step 0/24000 E/N=38282.9 Eref=38361.6 ess=1013
+  step 8000/24000 E/N=37243.2 Eref=37274.5 ess=995
+  step 16000/24000 E/N=37309.6 Eref=37351.2 ess=995
+solid_x384_N120: opt[frac_job=0.208 alpha=1995]  DMC E/N=37305.764 +/- 1.8, tail-corrected=41621.81  [opt 11s + dmc 346s]
+[Sat Jun 27 09:37:05 PM EDT 2026] paper worker 1 -> solid_x384_N224
+  step 0/24000 E/N=39327.2 Eref=39381.9 ess=1012
+  step 8000/24000 E/N=38395.3 Eref=38395.1 ess=999
+  step 16000/24000 E/N=38420.1 Eref=38372.6 ess=1000
+solid_x384_N224: opt[frac_job=0.15 alpha=1995]  DMC E/N=38402.009 +/- 1.7, tail-corrected=41561.031  [opt 11s + dmc 1160s]
+[Sat Jun 27 09:56:37 PM EDT 2026] paper worker 1 -> gas_x512_N256
+  step 0/24000 E/N=58042.9 Eref=58029.4 ess=1021
+  step 8000/24000 E/N=58819.4 Eref=58833.8 ess=1014
+  step 16000/24000 E/N=58775.8 Eref=58794.8 ess=1013
+gas_x512_N256: opt[frac_job=0.125 alpha=0]  DMC E/N=58785.291 +/- 3.4, tail-corrected=63334.803  [opt 13s + dmc 1506s]
+[Sat Jun 27 10:21:57 PM EDT 2026] paper worker 1 finished; processed 18 config(s)

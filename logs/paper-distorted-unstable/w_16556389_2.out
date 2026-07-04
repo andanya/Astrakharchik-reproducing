@@ -1,0 +1,14 @@
+[Sun Jun 28 07:23:16 PM EDT 2026] paper-distorted worker 2 on a1124u02n01.mghpcc.ycrc.yale.edu
+NVIDIA H200, 9.0
+[Sun Jun 28 07:23:16 PM EDT 2026] paper-distorted worker 2 -> solid_x512_N64
+  step 0/24000 E/N=55474.2 E_T/N=55507.3 pop=1028 acc=0.15
+  step 8000/24000 E/N=38018.2 E_T/N=37466.9 pop=3072 acc=0.28
+  step 16000/24000 E/N=36649.5 E_T/N=36161.1 pop=3072 acc=0.19
+solid_x512_N64: E/N=37312.737 +/- 70  tail(g2)=10056.2 (g2=1 ref 9099.0)  tail-corrected=47368.934  acc=0.220 pop~3029  [opt 11s + dmc 643s]
+[Sun Jun 28 07:34:11 PM EDT 2026] paper-distorted worker 2 -> solid_x512_N144
+  step 0/24000 E/N=58476.8 E_T/N=58501 pop=1018 acc=0.08
+  step 8000/24000 E/N=45499.2 E_T/N=45439.9 pop=1412 acc=0.13
+  step 16000/24000 E/N=43698.9 E_T/N=43427.1 pop=2141 acc=0.11
+solid_x512_N144: E/N=43991.56 +/- 71  tail(g2)=6771.4 (g2=1 ref 6066.0)  tail-corrected=50762.914  acc=0.114 pop~2070  [opt 10s + dmc 2129s]
+[Sun Jun 28 08:09:51 PM EDT 2026] paper-distorted worker 2 -> solid_x512_N256
+  step 0/24000 E/N=59885.7 E_T/N=59900.8 pop=1030 acc=0.05

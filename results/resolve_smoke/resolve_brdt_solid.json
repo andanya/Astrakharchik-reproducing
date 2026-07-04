@@ -1,0 +1,67 @@
+{
+  "backend": "gpu",
+  "block_energies": [
+    19083.30706748968,
+    19131.16861024476,
+    19134.068810272765,
+    19211.426030463164,
+    19213.52645788007,
+    19191.237561290527,
+    19156.80180934369,
+    19165.296532113345,
+    19171.122620677055,
+    19117.21346942245,
+    19082.4798882812,
+    19103.794322252783,
+    19156.085522588353,
+    19146.175054044856,
+    19115.12796300168,
+    19084.044652464814,
+    19128.158479322312,
+    19195.882927531955,
+    19207.56088520299,
+    19155.738365363923
+  ],
+  "config_path": "gpu_work/smoke/resolve_brdt_solid.yaml",
+  "density": 256.0,
+  "dmc_algorithm": "branching_cut_half_box",
+  "dmc_seconds": 26.26251220703125,
+  "dt_extrapolation": {
+    "E_2dt": 18996.2990451112,
+    "E_dt": 19147.510851462623,
+    "E_dt0": 19298.722657814047,
+    "dt": 1.07e-05,
+    "stderr_2dt": 4.033016366614322,
+    "stderr_dt": 9.526054160530022
+  },
+  "energy_raw": 19147.510851462623,
+  "energy_stderr": 9.526054160530022,
+  "energy_tail_corrected": 22586.61875978946,
+  "n_particles": 56,
+  "name": "resolve_smoke_brdt_solid_x256_N56",
+  "opt": {
+    "alpha": 1330.2150202128976,
+    "match_distance_fraction_job": 0.3
+  },
+  "opt_seconds": 3.9184911251068115,
+  "phase": "solid",
+  "pipeline": "resolve-cut_branching",
+  "population_mean": {
+    "2dt": 246.503,
+    "dt": 257.18
+  },
+  "pure_g2_tail_per_particle": {
+    "2dt": 3467.554244865472,
+    "dt": 3471.0491207090035
+  },
+  "settings": {
+    "block_size": 50,
+    "equilibration": 500,
+    "max_log_weight": 35.0,
+    "seed": 7,
+    "steps": 1500,
+    "time_step": 1.07e-05,
+    "walkers": 256
+  },
+  "tail_correction": 3439.1079083268382
+}

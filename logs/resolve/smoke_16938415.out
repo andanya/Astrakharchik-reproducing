@@ -1,0 +1,13 @@
+[Wed Jul  1 07:55:55 PM EDT 2026] resolve smoke on a1128u08n01.mghpcc.ycrc.yale.edu
+NVIDIA RTX 5000 Ada Generation
+=== validate_cut ===
+gas N=64: corner E/N = 359.332 (uniform-g2 estimate 320.682), gpu-vs-np rel err = 2.01e-14
+solid N=56: corner E/N = 436.755 (uniform-g2 estimate 344.595), gpu-vs-np rel err = 1.87e-14
+validate_cut: OK
+=== runner: resolve_cut_gas ===
+resolve_smoke_cut_gas_x256_N64 [cut]: E/N raw=19718.118 tail-corrected=22935.109 +/- 6.3  [opt 5s + dmc 7s]
+=== runner: resolve_cut_solid ===
+resolve_smoke_cut_solid_x256_N56 [cut]: E/N raw=19373.73 tail-corrected=22812.838 +/- 6.8  [opt 4s + dmc 6s]
+=== runner: resolve_ewald_solid ===
+resolve_smoke_ewald_solid_x256_N56 [ewald]: E/N raw=22867.183 tail-corrected=22867.183 +/- 5.6  [opt 4s + dmc 9s]
+[Wed Jul  1 07:56:37 PM EDT 2026] SMOKE OK

@@ -1,0 +1,92 @@
+{
+  "backend": "gpu",
+  "block_energies": [
+    28678.53704504178,
+    28672.500813492876,
+    28688.93406744563,
+    28647.038854973187,
+    28689.302388901684,
+    28742.449972438426,
+    28742.225413567954,
+    28648.172105985243,
+    28609.69193869708,
+    28583.6408756629,
+    28600.03260467518,
+    28624.47036621907,
+    28630.279713897584,
+    28682.892237480442,
+    28706.975066079656,
+    28657.687312015747,
+    28711.438721828585,
+    28680.58282864656,
+    28683.780662882735,
+    28735.99698417058
+  ],
+  "config_path": "gpu_work/smoke/paper_solid.yaml",
+  "density": 320.0,
+  "dmc_seconds": 26.78814697265625,
+  "energy_raw": 28670.83149870515,
+  "energy_stderr": 10.255454818950351,
+  "energy_tail_corrected": 31954.15906391952,
+  "ess_mean": 248.01269826276817,
+  "ess_min": 241.93140561491484,
+  "n_blocks": 20,
+  "n_particles": 120,
+  "name": "paper_solid_smoke_x320_N120",
+  "opt": {
+    "alpha": 1662.7687752661218,
+    "match_distance_fraction_job": 0.20784609690826522,
+    "match_distance_fraction_ref": 0.3,
+    "ref_size": [
+      7,
+      8
+    ],
+    "rmatch_phys": 0.12485374350863451,
+    "scan": [
+      {
+        "acceptance": 0.5022181791951683,
+        "alpha": 1662.7687752661218,
+        "alpha_coeff": 6.0,
+        "match_distance_fraction": 0.2,
+        "vmc_energy_per_particle": 27919.532980197535,
+        "vmc_stderr": 5.660958210211404
+      },
+      {
+        "acceptance": 0.5004970367732531,
+        "alpha": 1662.7687752661218,
+        "alpha_coeff": 6.0,
+        "match_distance_fraction": 0.25,
+        "vmc_energy_per_particle": 27960.458411477353,
+        "vmc_stderr": 6.607749004966419
+      },
+      {
+        "acceptance": 0.4992968525448641,
+        "alpha": 1662.7687752661218,
+        "alpha_coeff": 6.0,
+        "match_distance_fraction": 0.3,
+        "vmc_energy_per_particle": 27886.72765343126,
+        "vmc_stderr": 5.18874620100455
+      }
+    ],
+    "tail_form": "product",
+    "vmc_energy_per_particle": 27886.72765343126
+  },
+  "opt_seconds": 3.717677354812622,
+  "phase": "solid",
+  "pipeline": "paper",
+  "settings": {
+    "block_size": 50,
+    "drift_clip": null,
+    "equilibration": 500,
+    "max_log_weight": 35.0,
+    "max_snapshots": 256,
+    "pre_vmc_steps": 200,
+    "sample_stride": 0,
+    "seed": 7,
+    "steps": 1500,
+    "time_step": 5.2e-06,
+    "walker_batch_size": 16,
+    "walkers": 256
+  },
+  "tail_correction": 3283.327565214372
+}

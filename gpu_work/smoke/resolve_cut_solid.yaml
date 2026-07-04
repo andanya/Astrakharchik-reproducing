@@ -1,0 +1,7 @@
+name: resolve_smoke_cut_solid_x256_N56
+pipeline: cut
+phase: solid
+density: 256.0
+lattice_shape: [7, 8]
+dmc: {walkers: 256, steps: 1500, equilibration: 500, block_size: 50, time_step: 1.07e-05, seed: 7, max_log_weight: 35.0}
+varopt: {tail_form: product, rmatch_fractions: [0.2,0.25,0.3], alpha_coeffs: [6.0], vmc: {walkers: 256, sweeps: 500, burn_in: 150, measure_every: 5, seed: 7}}

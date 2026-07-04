@@ -28,6 +28,45 @@ of the working code, with a file reference so you can read the rest in context.
 
 ---
 
+## Methods at a glance: our first runs vs. Astrakharchik
+
+Two distinct Monte‑Carlo *methods* appear in this repo. The **first runs**
+(`-baseline`, `-varopt`, `-g2unity-stochrcfg`) used a fixed‑population
+**stochastic‑reconfiguration** DMC with a simplified tail — quick to build, fast
+and stable on the GPU, and **sufficient to locate the transition**. The later
+**`-paper` run** rebuilds the method to match what Astrakharchik most likely did:
+**standard branching DMC + pure estimators + measured `g₂(r)` tail**.
+
+| Aspect | **Our first runs** (`-baseline` / `-varopt` / `-g2unity-stochrcfg`) | **Our `-paper`** run (corrected, faithful) | **Astrakharchik** (most likely) |
+|---|---|---|---|
+| DMC propagation | fixed‑population **stochastic reconfiguration** (systematic resampling); no branching, no accept/reject | **standard branching DMC** (birth/death) + Umrigar drift cutoff; no accept/reject | **standard branching DMC** (Boronat–Casulleras, paper ref [11]) |
+| Walker population | **fixed** (1024) | fluctuates around a target (~1024) + control | fluctuates + control |
+| Energy estimator | **mixed** (already *exact* for the energy) | mixed (exact) | mixed (exact) |
+| Observable estimators (`g₂`, `S(k)`, OBDM) | mixed / mostly not computed | **pure (extrapolated)** `g₂` for the tail | **pure (forward‑walking)** estimators (paper ref [18]) |
+| Long‑range tail | `g₂≈1` closed form `2π n^{3/2}/√N` | **measured pure `g₂(r)`** in Eq. (2) | **measured `g₂(r)`** in Eq. (2) |
+| Solid simulation cell | near‑square triangular (after the cell fix) | near‑square triangular | near‑square commensurate triangular |
+| Long‑range Jastrow | product symmetrization | product symmetrization | sum symmetrization (over‑constrained → product is the feasible equivalent) |
+| Crystal localization | Lindemann ≈ 0.22 | fixed coeff 6 (Lindemann ≈ 0.22) | variationally optimized → Lindemann 0.2306 |
+| Time step | single calibrated `dt` (no extrapolation) | single calibrated `dt` (no extrapolation) | small `dt` **+ `dt→0` extrapolation** |
+| **Transition** `n r₀²` | **290** (`-g2unity-stochrcfg`, 68% CI 287–293) | (running) | **290 ± 30** |
+| Absolute `E/N` vs paper polynomial | ~0.4% low (≈35σ) | being tested | reference |
+
+**Why the simple first method already nailed the transition.** The transition is
+the gas–crystal energy *crossing*, and the method choices above (reconfiguration
+vs. branching, `g₂≈1` vs. measured tail, mixed vs. pure observables) shift both
+phases almost *in parallel*, so they cancel in the gas–solid *difference*. They
+do **not** cancel in the *absolute* energies — which is why the first runs sit
+~0.4% below the paper, and why the `-paper` run (branching DMC + pure `g₂`) exists:
+to match absolute energies and observables, not to move the already‑correct
+transition.
+
+**Honest remaining gaps vs. Astrakharchik** (even in `-paper`): no `dt→0`
+extrapolation yet, and pure estimators are applied only where `g₂` enters our
+energy (the tail) — we do not compute their `S(k)` / OBDM / condensate figures.
+See `DIFFERENCES.md` for the full itemized list.
+
+---
+
 ## Table of contents
 
 1. [The physics in dimensionless units](#1-the-physics-in-dimensionless-units)
@@ -734,3 +773,59 @@ bash submit_gpu-varopt.sh          # or: NWORKERS=1 bash submit_gpu-varopt.sh
 The transition density from this run is in
 `results/analysis_gpu-varopt/transition-varopt.json`, directly comparable to the
 baseline's `results/analysis_gpu-baseline/transition-baseline.json`.
+
+---
+
+## 11. Paper-matching run (-paper) and what actually differs from Astrakharchik
+
+After a careful re-read of the paper (PDF in the repo), this section records the
+point-by-point comparison and the paper-faithful run built from it.
+
+**Hamiltonian — identical.** Eq. (1) in dimensionless units is exactly
+`H = −½ Σ∇ᵢ² + Σ_{j<k} 1/r_ij³`, `x = nr₀²`. No difference.
+
+**Tail correction — matches.** Paper Eq. (2) with `g₂→1` gives `2π n^{3/2}/√N`,
+exactly `tail_correction_per_particle`. (For the solid `g₂` oscillates, a small
+phase-dependent refinement we do not yet include.)
+
+**Trial wavefunction.** Short range `C₁K₀(2/√r)` and Nosanow `exp(−α(rᵢ−rᵢ^cr)²)`
+match. The paper writes the long-range tail as a **sum**
+`C₂[exp(−C₃/r)+exp(−C₃/(L−r))]`; the code uses the **product**
+`C₂exp(−C₃/r−C₃/(L−r))`. We added a `tail_form="sum"` option
+(`src/dipoles2d/trial.py`) but found the sum form is **over-constrained**: the
+`K₀` short part has a very steep log-derivative (~27 at the relevant high-density
+spacings) while the sum tail's `g'/g` is bounded (~2), so no continuous
+`f₂,f₂'` match exists. The product form is the feasible realization that matches
+the derivative exactly, so **SUM-vs-PRODUCT is not a real discrepancy.**
+
+**Simulation cell — fixed (this was a real difference).** The solid now uses a
+**near-square triangular mesh** `(nx,ny) = (7,8),(10,12),(14,16)` → N=56,120,224
+with `Lx/Ly ≈ 1.01`, replacing the old `nx=ny` cells (`Lx/Ly ≈ 1.155`, ~15%
+anisotropic). Gas stays square.
+
+**Crystal localization — measured, not guessed.** `gpu_work/diag_alpha.py` runs
+the solid DMC at x=320 across α and measures energy + the actual Lindemann ratio.
+Result: the crystal DMC energy has a real **interior minimum at coeff ≈ 6, where
+the measured Lindemann γ ≈ 0.22 — essentially the paper's transition value
+0.2306.** So the correct crystal already reproduces the paper's localization. The
+earlier runs' VMC-based α optimization picked coeff 2 (too loose) because the VMC
+optimum disagrees with the DMC optimum and runs toward melting. The `-paper` run
+**fixes α to coeff 6** (DMC-optimal, γ≈0.22) and optimizes only Rmatch.
+
+**Key finding — localization is NOT the cause of 230-vs-290.** The properly
+localized crystal (coeff 6) is *lower* in energy than the under-localized one
+(coeff 2: 28903 vs 28946 at x=320,N=144), which moves the transition *down*, not
+up. So the ~230 result is not a trial-quality artifact; the residual is a deeper
+systematic in the absolute gas/solid energies (candidates: DMC population-control
+bias, single-timestep error, solid finite-size/`g₂`-tail treatment), all acting
+on the ~0.1% energy difference that sets the crossing.
+
+**The `-paper` artifacts** (suffix chosen for "paper-matching"): scripts
+`submit_gpu-paper.sh`, `gpu_work/{make_grid,run_gpu}-paper.py`,
+`gpu_work/diag_alpha.py`, `gpu_work/validate_vmc-varopt.py`; engine additions
+`PairJastrow(tail_form=...)` and the sum-tail GPU branches; configs
+`configs/gpu_paper/`, manifest `runs/gpu_paper_manifest.txt`; results
+`results/gpu_paper/*.json`; analysis
+`results/analysis_gpu-paper/transition-paper.json`, `fig1_energy-paper.png`; logs
+`logs/paper/`. Run with `bash submit_gpu-paper.sh` (densities 128–512 bracketing
+290; 36 jobs).

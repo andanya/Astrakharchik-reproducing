@@ -1,0 +1,40 @@
+{
+  "backend": "gpu",
+  "config_path": "configs/gpu_paper/gas_x400_N64.yaml",
+  "density": 400.0,
+  "dmc_algorithm": "branching_forward_walking",
+  "dmc_seconds": 412.7117373943329,
+  "dt_extrapolation": {
+    "E_2dt": 38177.731833219616,
+    "E_dt": 38153.00544089462,
+    "E_dt0": 38128.27904856963,
+    "dt": 5.12e-06,
+    "tail_2dt": 6331.304312948145,
+    "tail_dt": 6325.92650656115,
+    "tail_dt0": 6320.548700174155
+  },
+  "energy_raw": 38128.27904856963,
+  "energy_stderr": 3.6499599640617397,
+  "energy_tail_corrected": 44448.82774874379,
+  "n_blocks": 110,
+  "n_particles": 64,
+  "name": "gas_x400_N64",
+  "opt": {
+    "alpha": 0.0,
+    "match_distance_fraction_job": 0.3499999999999999
+  },
+  "opt_seconds": 10.871082067489624,
+  "phase": "gas",
+  "pipeline": "paper",
+  "population_mean": 1538.4820909090909,
+  "settings": {
+    "block_size": 200,
+    "equilibration": 8000,
+    "seed": 20270601,
+    "steps": 30000,
+    "time_step": 5.12e-06,
+    "walkers": 1536
+  },
+  "tail_correction": 6320.548700174155,
+  "tail_method": "pure_g2_forward_walking"
+}

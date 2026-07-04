@@ -1,0 +1,156 @@
+[Thu Jul  2 10:01:34 PM EDT 2026] resolve worker 1 on a1126u02n01.mghpcc.ycrc.yale.edu
+NVIDIA H200
+[Thu Jul  2 10:01:34 PM EDT 2026] running validate_cut on this GPU
+gas N=64: corner E/N = 359.332 (uniform-g2 estimate 320.682), gpu-vs-np rel err = 2.01e-14
+solid N=56: corner E/N = 436.755 (uniform-g2 estimate 344.595), gpu-vs-np rel err = 1.87e-14
+validate_cut: OK
+[Thu Jul  2 10:01:39 PM EDT 2026] resolve -> cut_solid_x256_N460 (gpu_resolve-cut)
+[Thu Jul  2 10:01:40 PM EDT 2026] FAILED cut_solid_x256_N460
+[Thu Jul  2 10:01:41 PM EDT 2026] resolve -> cut_gas_x256_N256 (gpu_resolve-cut)
+  step 0/20000 E/N=21046.5 Eref=21039.6 ess=1021
+  step 8000/20000 E/N=21362.6 Eref=21370.9 ess=1007
+  step 16000/20000 E/N=21377.3 Eref=21382.5 ess=1008
+cut_gas_x256_N256 [cut]: E/N raw=21360.471 tail-corrected=22968.967 +/- 1.2  [opt 11s + dmc 1269s]
+[Thu Jul  2 10:23:01 PM EDT 2026] resolve -> cut_gas_x256_N400 (gpu_resolve-cut)
+  step 0/24000 E/N=21367.8 Eref=21362.6 ess=1021
+  step 8000/24000 E/N=21690.7 Eref=21683.8 ess=1011
+  step 16000/24000 E/N=21722.2 Eref=21729.3 ess=1008
+cut_gas_x256_N400 [cut]: E/N raw=21703.989 tail-corrected=22990.786 +/- 1.2  [opt 11s + dmc 3703s]
+[Thu Jul  2 11:24:56 PM EDT 2026] resolve -> var_gas_x256_N256_w4096 (gpu_resolve-variants)
+  step 0/20000 E/N=22658.6 ess=4085
+  step 8000/20000 E/N=22958.4 ess=4031
+  step 16000/20000 E/N=22952.3 ess=4036
+var_gas_x256_N256_w4096 [ewald]: E/N raw=22958.167 tail-corrected=22958.167 +/- 0.95  [opt 11s + dmc 8929s]
+[Fri Jul  3 01:53:57 AM EDT 2026] resolve -> var_gas_x256_N256_dtx0p5 (gpu_resolve-variants)
+  step 0/20000 E/N=22655.9 ess=1023
+  step 8000/20000 E/N=22987.9 ess=1020
+  step 16000/20000 E/N=22982.3 ess=1020
+var_gas_x256_N256_dtx0p5 [ewald]: E/N raw=22968.759 tail-corrected=22968.759 +/- 1.6  [opt 11s + dmc 2244s]
+[Fri Jul  3 02:31:32 AM EDT 2026] resolve -> var_solid_x256_N224_dtx0p5 (gpu_resolve-variants)
+  step 0/20000 E/N=23714.4 ess=1020
+  step 8000/20000 E/N=22950 ess=1013
+  step 16000/20000 E/N=22961.7 ess=1014
+var_solid_x256_N224_dtx0p5 [ewald]: E/N raw=22962.347 tail-corrected=22962.347 +/- 1.7  [opt 9s + dmc 1721s]
+[Fri Jul  3 03:00:23 AM EDT 2026] resolve -> cut_solid_x256_N1020 (gpu_resolve-cut)
+  step 0/24000 E/N=22924.1 Eref=22946.4 ess=1010
+  step 8000/24000 E/N=22215.2 Eref=22211.4 ess=990
+  step 16000/24000 E/N=22225.1 Eref=22221.7 ess=994
+cut_solid_x256_N1020 [cut]: E/N raw=22213.868 tail-corrected=23019.691 +/- 1.1  [opt 9s + dmc 24321s]
+[Fri Jul  3 09:45:54 AM EDT 2026] resolve -> gas_x96_N64 (gpu_resolve-ewald)
+  step 0/20000 E/N=5473.22 ess=1023
+  step 8000/20000 E/N=5564.24 ess=1018
+  step 16000/20000 E/N=5562.4 ess=1018
+gas_x96_N64 [ewald]: E/N raw=5565.6316 tail-corrected=5565.6316 +/- 0.25  [opt 11s + dmc 161s]
+[Fri Jul  3 09:48:47 AM EDT 2026] resolve -> gas_x96_N256 (gpu_resolve-ewald)
+  step 0/20000 E/N=5484.72 ess=1021
+  step 8000/20000 E/N=5573.18 ess=1000
+  step 16000/20000 E/N=5569.43 ess=999
+gas_x96_N256 [ewald]: E/N raw=5572.2965 tail-corrected=5572.2965 +/- 0.26  [opt 11s + dmc 2253s]
+[Fri Jul  3 10:26:32 AM EDT 2026] resolve -> gas_x128_N64 (gpu_resolve-ewald)
+  step 0/20000 E/N=8292.16 ess=1022
+  step 8000/20000 E/N=8418.06 ess=1012
+  step 16000/20000 E/N=8425.24 ess=1011
+gas_x128_N64 [ewald]: E/N raw=8419.8456 tail-corrected=8419.8456 +/- 0.32  [opt 11s + dmc 160s]
+[Fri Jul  3 10:29:24 AM EDT 2026] resolve -> gas_x128_N144 (gpu_resolve-ewald)
+  step 0/20000 E/N=8307.3 ess=1021
+  step 8000/20000 E/N=8427.15 ess=1003
+  step 16000/20000 E/N=8428.41 ess=1001
+gas_x128_N144 [ewald]: E/N raw=8426.1095 tail-corrected=8426.1095 +/- 0.44  [opt 11s + dmc 727s]
+[Fri Jul  3 10:41:42 AM EDT 2026] resolve -> solid_x128_N56 (gpu_resolve-ewald)
+  step 0/20000 E/N=8864.57 ess=1016
+  step 8000/20000 E/N=8426.53 ess=989
+  step 16000/20000 E/N=8440.49 ess=993
+solid_x128_N56 [ewald]: E/N raw=8422.4905 tail-corrected=8422.4905 +/- 0.87  [opt 9s + dmc 128s]
+[Fri Jul  3 10:44:00 AM EDT 2026] resolve -> solid_x128_N120 (gpu_resolve-ewald)
+  step 0/20000 E/N=8907.24 ess=1005
+  step 8000/20000 E/N=8405.18 ess=956
+  step 16000/20000 E/N=8457.61 ess=952
+solid_x128_N120 [ewald]: E/N raw=8435.51 tail-corrected=8435.51 +/- 0.73  [opt 9s + dmc 513s]
+[Fri Jul  3 10:52:43 AM EDT 2026] resolve -> solid_x128_N224 (gpu_resolve-ewald)
+  step 0/20000 E/N=8921.29 ess=1001
+  step 8000/20000 E/N=8477.36 ess=962
+  step 16000/20000 E/N=8457.85 ess=946
+solid_x128_N224 [ewald]: E/N raw=8458.3882 tail-corrected=8458.3882 +/- 0.7  [opt 9s + dmc 1718s]
+[Fri Jul  3 11:21:31 AM EDT 2026] resolve -> gas_x196_N256 (gpu_resolve-ewald)
+  step 0/20000 E/N=15384.5 ess=1021
+  step 8000/20000 E/N=15591.3 ess=1006
+  step 16000/20000 E/N=15599.3 ess=1007
+gas_x196_N256 [ewald]: E/N raw=15603.952 tail-corrected=15603.952 +/- 0.81  [opt 11s + dmc 2243s]
+[Fri Jul  3 11:59:05 AM EDT 2026] resolve -> gas_x384_N64 (gpu_resolve-ewald)
+  step 0/20000 E/N=40636.5 ess=1021
+  step 8000/20000 E/N=41260.9 ess=1010
+  step 16000/20000 E/N=41250.1 ess=1010
+gas_x384_N64 [ewald]: E/N raw=41285.133 tail-corrected=41285.133 +/- 1.9  [opt 11s + dmc 161s]
+[Fri Jul  3 12:01:58 PM EDT 2026] resolve -> gas_x384_N144 (gpu_resolve-ewald)
+  step 0/20000 E/N=40707.8 ess=1021
+  step 8000/20000 E/N=41268.9 ess=1012
+  step 16000/20000 E/N=41371.7 ess=1011
+gas_x384_N144 [ewald]: E/N raw=41330.748 tail-corrected=41330.748 +/- 2.4  [opt 11s + dmc 727s]
+[Fri Jul  3 12:14:17 PM EDT 2026] resolve -> solid_x384_N56 (gpu_resolve-ewald)
+  step 0/20000 E/N=41963.4 ess=1014
+  step 8000/20000 E/N=41150.4 ess=995
+  step 16000/20000 E/N=41223 ess=1000
+solid_x384_N56 [ewald]: E/N raw=41125.831 tail-corrected=41125.831 +/- 2  [opt 9s + dmc 128s]
+[Fri Jul  3 12:16:35 PM EDT 2026] resolve -> solid_x384_N120 (gpu_resolve-ewald)
+  step 0/20000 E/N=42164.4 ess=1012
+  step 8000/20000 E/N=41216.4 ess=994
+  step 16000/20000 E/N=41147.2 ess=996
+solid_x384_N120 [ewald]: E/N raw=41191.563 tail-corrected=41191.563 +/- 2.2  [opt 9s + dmc 513s]
+[Fri Jul  3 12:25:17 PM EDT 2026] resolve -> solid_x384_N224 (gpu_resolve-ewald)
+  step 0/20000 E/N=42173.9 ess=1010
+  step 8000/20000 E/N=41286.5 ess=1000
+  step 16000/20000 E/N=41252.6 ess=997
+solid_x384_N224 [ewald]: E/N raw=41240.337 tail-corrected=41240.337 +/- 2.3  [opt 9s + dmc 1718s]
+[Fri Jul  3 12:54:05 PM EDT 2026] resolve -> gas_x512_N256 (gpu_resolve-ewald)
+  step 0/20000 E/N=61943.3 ess=1022
+  step 8000/20000 E/N=62899.6 ess=1015
+  step 16000/20000 E/N=62715.4 ess=1015
+gas_x512_N256 [ewald]: E/N raw=62870.832 tail-corrected=62870.832 +/- 3.7  [opt 11s + dmc 2242s]
+[Fri Jul  3 01:31:39 PM EDT 2026] resolve -> gas_x768_N64 (gpu_resolve-ewald)
+  step 0/20000 E/N=112176 ess=1021
+  step 8000/20000 E/N=113261 ess=1013
+  step 16000/20000 E/N=113373 ess=1014
+gas_x768_N64 [ewald]: E/N raw=113277.42 tail-corrected=113277.42 +/- 5.8  [opt 11s + dmc 161s]
+[Fri Jul  3 01:34:32 PM EDT 2026] resolve -> gas_x768_N144 (gpu_resolve-ewald)
+  step 0/20000 E/N=112304 ess=1022
+  step 8000/20000 E/N=113500 ess=1015
+  step 16000/20000 E/N=113369 ess=1015
+gas_x768_N144 [ewald]: E/N raw=113451.71 tail-corrected=113451.71 +/- 6.9  [opt 11s + dmc 727s]
+[Fri Jul  3 01:46:50 PM EDT 2026] resolve -> solid_x768_N56 (gpu_resolve-ewald)
+  step 0/20000 E/N=113622 ess=1016
+  step 8000/20000 E/N=112871 ess=1009
+  step 16000/20000 E/N=112718 ess=1007
+solid_x768_N56 [ewald]: E/N raw=112742.23 tail-corrected=112742.23 +/- 4.6  [opt 9s + dmc 128s]
+[Fri Jul  3 01:49:08 PM EDT 2026] resolve -> solid_x768_N120 (gpu_resolve-ewald)
+  step 0/20000 E/N=114006 ess=1015
+  step 8000/20000 E/N=112908 ess=1009
+  step 16000/20000 E/N=112885 ess=1006
+solid_x768_N120 [ewald]: E/N raw=112857.13 tail-corrected=112857.13 +/- 5.7  [opt 9s + dmc 513s]
+[Fri Jul  3 01:57:51 PM EDT 2026] resolve -> solid_x768_N224 (gpu_resolve-ewald)
+  step 0/20000 E/N=114013 ess=1014
+  step 8000/20000 E/N=112949 ess=1008
+  step 16000/20000 E/N=112994 ess=1008
+solid_x768_N224 [ewald]: E/N raw=112938.6 tail-corrected=112938.6 +/- 4.6  [opt 9s + dmc 1720s]
+[Fri Jul  3 02:26:41 PM EDT 2026] resolve -> solid_x1024_N224 (gpu_resolve-ewald)
+  step 0/20000 E/N=172693 ess=1007
+  step 8000/20000 E/N=171816 ess=1001
+  step 16000/20000 E/N=171823 ess=997
+solid_x1024_N224 [ewald]: E/N raw=171748.53 tail-corrected=171748.53 +/- 5.8  [opt 9s + dmc 1719s]
+[Fri Jul  3 02:55:29 PM EDT 2026] resolve -> solid_x128_N378 (gpu_resolve-ewald)
+[Fri Jul  3 02:55:30 PM EDT 2026] FAILED solid_x128_N378
+[Fri Jul  3 02:55:30 PM EDT 2026] resolve -> gas_x512_N400 (gpu_resolve-ewald)
+  step 0/24000 E/N=61951 ess=1021
+  step 8000/24000 E/N=62880.2 ess=1012
+  step 16000/24000 E/N=62854.8 ess=1013
+gas_x512_N400 [ewald]: E/N raw=62938.416 tail-corrected=62938.416 +/- 3.4  [opt 11s + dmc 6497s]
+[Fri Jul  3 04:43:59 PM EDT 2026] resolve -> cut_solid_x256_N504 (gpu_resolve-cut)
+  step 0/24000 E/N=22556.8 Eref=22588.7 ess=1008
+  step 8000/24000 E/N=21807.5 Eref=21821.5 ess=989
+  step 16000/24000 E/N=21840.2 Eref=21825.7 ess=991
+cut_solid_x256_N504 [cut]: E/N raw=21830.391 tail-corrected=22976.76 +/- 1.2  [opt 9s + dmc 5866s]
+[Fri Jul  3 06:21:55 PM EDT 2026] resolve -> solid_x512_N418 (gpu_resolve-ewald)
+  step 0/24000 E/N=63673.3 ess=1012
+  step 8000/24000 E/N=62791.8 ess=1008
+  step 16000/24000 E/N=62654.6 ess=1004
+solid_x512_N418 [ewald]: E/N raw=62673.581 tail-corrected=62673.581 +/- 2.5  [opt 9s + dmc 7096s]
+[Fri Jul  3 08:20:21 PM EDT 2026] resolve worker 1 done

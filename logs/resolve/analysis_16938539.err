@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/da753/Astrakharchik-reproducing/src/dipoles2d/cli.py", line 344, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/da753/Astrakharchik-reproducing/src/dipoles2d/cli.py", line 67, in main
+    args.func(args)
+  File "/home/da753/Astrakharchik-reproducing/src/dipoles2d/cli.py", line 291, in _cmd_analyze
+    estimate = estimate_transition(rows, n_bootstrap=args.bootstrap)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/da753/Astrakharchik-reproducing/src/dipoles2d/analysis.py", line 158, in estimate_transition
+    gas_params, _ = fit_equation_of_state(rows, "gas")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/da753/Astrakharchik-reproducing/src/dipoles2d/analysis.py", line 108, in fit_equation_of_state
+    raise ValueError(f"Need at least three densities to fit the {phase} equation of state.")
+ValueError: Need at least three densities to fit the gas equation of state.

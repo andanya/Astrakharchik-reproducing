@@ -1,0 +1,30 @@
+[Fri Jul  3 04:55:52 AM EDT 2026] resolve worker 3 on a1126u11n01.mghpcc.ycrc.yale.edu
+NVIDIA H200
+[Fri Jul  3 04:55:52 AM EDT 2026] resolve -> gas_x256_N900 (gpu_resolve-ewald)
+  step 0/24000 E/N=22658.6 ess=1021
+  step 8000/24000 E/N=23038.9 ess=1008
+  step 16000/24000 E/N=23041.1 ess=1010
+gas_x256_N900 [ewald]: E/N raw=23032.513 tail-corrected=23032.513 +/- 1.2  [opt 11s + dmc 32881s]
+[Fri Jul  3 02:04:06 PM EDT 2026] resolve -> gas_x1024_N64 (gpu_resolve-ewald)
+  step 0/20000 E/N=170990 ess=1021
+  step 8000/20000 E/N=172499 ess=1016
+  step 16000/20000 E/N=172553 ess=1016
+gas_x1024_N64 [ewald]: E/N raw=172437.03 tail-corrected=172437.03 +/- 11  [opt 11s + dmc 160s]
+[Fri Jul  3 02:06:58 PM EDT 2026] resolve -> gas_x1024_N144 (gpu_resolve-ewald)
+  step 0/20000 E/N=171205 ess=1020
+  step 8000/20000 E/N=172745 ess=1014
+  step 16000/20000 E/N=172802 ess=1013
+gas_x1024_N144 [ewald]: E/N raw=172667.84 tail-corrected=172667.84 +/- 11  [opt 11s + dmc 726s]
+[Fri Jul  3 02:19:16 PM EDT 2026] resolve -> gas_x1024_N256 (gpu_resolve-ewald)
+  step 0/20000 E/N=171214 ess=1017
+  step 8000/20000 E/N=172567 ess=1004
+  step 16000/20000 E/N=172793 ess=1005
+gas_x1024_N256 [ewald]: E/N raw=172865.78 tail-corrected=172865.78 +/- 11  [opt 11s + dmc 2240s]
+[Fri Jul  3 02:56:48 PM EDT 2026] resolve -> solid_x512_N378 (gpu_resolve-ewald)
+[Fri Jul  3 02:56:48 PM EDT 2026] FAILED solid_x512_N378
+[Fri Jul  3 02:56:48 PM EDT 2026] resolve -> var_solid_x256_N504_w2048 (gpu_resolve-variants)
+  step 0/24000 E/N=23715.7 ess=2018
+  step 8000/24000 E/N=23003.6 ess=1982
+  step 16000/24000 E/N=22938.8 ess=1959
+var_solid_x256_N504_w2048 [ewald]: E/N raw=22979.026 tail-corrected=22979.026 +/- 1.1  [opt 9s + dmc 20559s]
+[Fri Jul  3 08:39:37 PM EDT 2026] resolve worker 3 done

@@ -1,0 +1,40 @@
+{
+  "backend": "gpu",
+  "config_path": "configs/gpu_paper/solid_x200_N288.yaml",
+  "density": 200.0,
+  "dmc_algorithm": "branching_forward_walking",
+  "dmc_seconds": 7501.569180011749,
+  "dt_extrapolation": {
+    "E_2dt": 15178.937682466221,
+    "E_dt": 15153.101323775496,
+    "E_dt0": 15127.26496508477,
+    "dt": 6.826667e-06,
+    "tail_2dt": 1058.0583818512562,
+    "tail_dt": 1058.329449750185,
+    "tail_dt0": 1058.6005176491137
+  },
+  "energy_raw": 15127.26496508477,
+  "energy_stderr": 1.1263163477024065,
+  "energy_tail_corrected": 16185.865482733885,
+  "n_blocks": 110,
+  "n_particles": 288,
+  "name": "solid_x200_N288",
+  "opt": {
+    "alpha": 1039.2304845413264,
+    "match_distance_fraction_job": 0.13333333333333333
+  },
+  "opt_seconds": 8.843212604522705,
+  "phase": "solid",
+  "pipeline": "paper",
+  "population_mean": 1540.8055,
+  "settings": {
+    "block_size": 200,
+    "equilibration": 8000,
+    "seed": 20270601,
+    "steps": 30000,
+    "time_step": 6.826667e-06,
+    "walkers": 1536
+  },
+  "tail_correction": 1058.6005176491137,
+  "tail_method": "pure_g2_forward_walking"
+}

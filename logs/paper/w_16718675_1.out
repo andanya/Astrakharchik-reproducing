@@ -1,0 +1,158 @@
+[Mon Jun 29 07:17:22 PM EDT 2026] converged paper worker on a1126u19n01.mghpcc.ycrc.yale.edu
+NVIDIA H200
+[Mon Jun 29 07:17:23 PM EDT 2026] paper -> gas_x200_N64
+  step 0/30000 E/N=13807.8 pop=1535
+  step 10000/30000 E/N=14041.6 pop=1554
+  step 20000/30000 E/N=14032.6 pop=1520
+  step 0/30000 E/N=13816.7 pop=1504
+  step 10000/30000 E/N=14052.2 pop=1500
+  step 20000/30000 E/N=14053.2 pop=1496
+gas_x200_N64: E/N(dt->0)=14022.556 +/- 0.81  (dt 14037.2, 2dt 14051.9)  pure-g2 tail=2237.5  tail-corr=16260.026  [opt 11s + dmc 424s]
+[Mon Jun 29 07:24:39 PM EDT 2026] paper -> gas_x200_N144
+  step 0/30000 E/N=14504.9 pop=1526
+  step 10000/30000 E/N=14718.6 pop=1559
+  step 20000/30000 E/N=14689.4 pop=1584
+  step 0/30000 E/N=14509.1 pop=1502
+  step 10000/30000 E/N=14748.6 pop=1501
+  step 20000/30000 E/N=14729.6 pop=1629
+gas_x200_N144: E/N(dt->0)=14700.595 +/- 1.3  (dt 14718.4, 2dt 14736.2)  pure-g2 tail=1487.9  tail-corr=16188.473  [opt 11s + dmc 1878s]
+[Mon Jun 29 07:56:09 PM EDT 2026] paper -> gas_x200_N256
+  step 0/30000 E/N=14838 pop=1524
+  step 10000/30000 E/N=15064.3 pop=1521
+  step 20000/30000 E/N=15076.4 pop=1284
+  step 0/30000 E/N=14841.1 pop=1514
+  step 10000/30000 E/N=15080.4 pop=1563
+  step 20000/30000 E/N=15086.3 pop=1722
+gas_x200_N256: E/N(dt->0)=15045.722 +/- 1.3  (dt 15064.6, 2dt 15083.5)  pure-g2 tail=1116.0  tail-corr=16161.723  [opt 11s + dmc 5807s]
+[Mon Jun 29 09:33:08 PM EDT 2026] paper -> gas_x200_N400
+  step 0/30000 E/N=15038.9 pop=1537
+  step 10000/30000 E/N=15272.8 pop=1554
+  step 20000/30000 E/N=15288.7 pop=1462
+  step 0/30000 E/N=15041.6 pop=1525
+  step 10000/30000 E/N=15306.9 pop=1177
+  step 20000/30000 E/N=15302.4 pop=1758
+gas_x200_N400: E/N(dt->0)=15259.187 +/- 1.4  (dt 15277.3, 2dt 15295.3)  pure-g2 tail=892.0  tail-corr=16151.19  [opt 11s + dmc 14096s]
+[Tue Jun 30 01:28:16 AM EDT 2026] paper -> solid_x200_N56
+  step 0/30000 E/N=14454.8 pop=1595
+  step 10000/30000 E/N=13879.2 pop=1610
+  step 20000/30000 E/N=13873.5 pop=1610
+  step 0/30000 E/N=14341.4 pop=1806
+  step 10000/30000 E/N=13869.1 pop=1410
+  step 20000/30000 E/N=13875.9 pop=1442
+solid_x200_N56: E/N(dt->0)=13902.754 +/- 0.74  (dt 13883.2, 2dt 13863.7)  pure-g2 tail=2398.6  tail-corr=16301.391  [opt 9s + dmc 321s]
+[Tue Jun 30 01:33:47 AM EDT 2026] paper -> solid_x200_N120
+  step 0/30000 E/N=15233 pop=1580
+  step 10000/30000 E/N=14609.7 pop=1423
+  step 20000/30000 E/N=14581.3 pop=1692
+  step 0/30000 E/N=15155.9 pop=1801
+  step 10000/30000 E/N=14612.5 pop=1505
+  step 20000/30000 E/N=14622.2 pop=1405
+solid_x200_N120: E/N(dt->0)=14589.956 +/- 0.92  (dt 14599.3, 2dt 14608.7)  pure-g2 tail=1687.7  tail-corr=16277.652  [opt 9s + dmc 1312s]
+[Tue Jun 30 01:55:49 AM EDT 2026] paper -> solid_x200_N224
+  step 0/30000 E/N=15635.9 pop=1583
+  step 10000/30000 E/N=15019.9 pop=1415
+  step 20000/30000 E/N=14992.8 pop=1887
+  step 0/30000 E/N=15582.2 pop=1795
+  step 10000/30000 E/N=15053.5 pop=1336
+  step 20000/30000 E/N=15038.6 pop=1640
+solid_x200_N224: E/N(dt->0)=14997.68 +/- 0.9  (dt 15018.8, 2dt 15039.8)  pure-g2 tail=1207.3  tail-corr=16204.963  [opt 9s + dmc 4527s]
+[Tue Jun 30 03:11:26 AM EDT 2026] paper -> solid_x200_N288
+  step 0/30000 E/N=15788.8 pop=1611
+  step 10000/30000 E/N=15122.3 pop=1933
+  step 20000/30000 E/N=15151.9 pop=1417
+  step 0/30000 E/N=15743.4 pop=1827
+  step 10000/30000 E/N=15178.9 pop=1513
+  step 20000/30000 E/N=15187 pop=1470
+solid_x200_N288: E/N(dt->0)=15127.265 +/- 1.1  (dt 15153.1, 2dt 15178.9)  pure-g2 tail=1058.6  tail-corr=16185.865  [opt 9s + dmc 7502s]
+[Tue Jun 30 05:16:38 AM EDT 2026] paper -> gas_x256_N64
+  step 0/30000 E/N=19719.2 pop=1533
+  step 10000/30000 E/N=20049.9 pop=1504
+  step 20000/30000 E/N=20018.5 pop=1616
+  step 0/30000 E/N=19731.4 pop=1501
+  step 10000/30000 E/N=20069 pop=1431
+  step 20000/30000 E/N=20049.1 pop=1533
+gas_x256_N64: E/N(dt->0)=20011.646 +/- 1.5  (dt 20029.2, 2dt 20046.7)  pure-g2 tail=3239.7  tail-corr=23251.372  [opt 11s + dmc 415s]
+[Tue Jun 30 05:23:45 AM EDT 2026] paper -> gas_x256_N144
+  step 0/30000 E/N=20726.8 pop=1530
+  step 10000/30000 E/N=21035 pop=1410
+  step 20000/30000 E/N=21031.4 pop=1550
+  step 0/30000 E/N=20732.9 pop=1504
+  step 10000/30000 E/N=21046.1 pop=1441
+  step 20000/30000 E/N=21047.5 pop=1385
+gas_x256_N144: E/N(dt->0)=20995.959 +/- 2.1  (dt 21016.4, 2dt 21036.9)  pure-g2 tail=2155.1  tail-corr=23151.022  [opt 11s + dmc 1870s]
+[Tue Jun 30 05:55:07 AM EDT 2026] paper -> gas_x256_N256
+  step 0/30000 E/N=21209.5 pop=1524
+  step 10000/30000 E/N=21495.7 pop=1769
+  step 20000/30000 E/N=21527.5 pop=1523
+  step 0/30000 E/N=21214 pop=1515
+  step 10000/30000 E/N=21561.5 pop=1265
+  step 20000/30000 E/N=21530.5 pop=1575
+gas_x256_N256: E/N(dt->0)=21495.393 +/- 2.1  (dt 21518.0, 2dt 21540.5)  pure-g2 tail=1615.2  tail-corr=23110.588  [opt 11s + dmc 5797s]
+[Tue Jun 30 07:31:56 AM EDT 2026] paper -> gas_x256_N400
+  step 0/30000 E/N=21500.4 pop=1538
+  step 10000/30000 E/N=21822 pop=1371
+  step 20000/30000 E/N=21854.1 pop=1551
+  step 0/30000 E/N=21504.3 pop=1528
+  step 10000/30000 E/N=21841.7 pop=1715
+  step 20000/30000 E/N=21840.1 pop=1838
+gas_x256_N400: E/N(dt->0)=21806.729 +/- 2.2  (dt 21827.0, 2dt 21847.4)  pure-g2 tail=1291.1  tail-corr=23097.782  [opt 11s + dmc 14060s]
+[Tue Jun 30 11:26:28 AM EDT 2026] paper -> solid_x256_N56
+  step 0/30000 E/N=20453 pop=1581
+  step 10000/30000 E/N=19786 pop=1504
+  step 20000/30000 E/N=19788.6 pop=1493
+  step 0/30000 E/N=20329.6 pop=1738
+  step 10000/30000 E/N=19763 pop=1451
+  step 20000/30000 E/N=19778.7 pop=1408
+solid_x256_N56: E/N(dt->0)=19802.74 +/- 1.2  (dt 19780.7, 2dt 19758.6)  pure-g2 tail=3476.5  tail-corr=23279.224  [opt 9s + dmc 323s]
+[Tue Jun 30 11:32:01 AM EDT 2026] paper -> solid_x256_N120
+  step 0/30000 E/N=21560.7 pop=1567
+  step 10000/30000 E/N=20789 pop=1834
+  step 20000/30000 E/N=20797.5 pop=1666
+  step 0/30000 E/N=21475.9 pop=1731
+  step 10000/30000 E/N=20822.7 pop=1587
+  step 20000/30000 E/N=20828.4 pop=1409
+solid_x256_N120: E/N(dt->0)=20793.901 +/- 1.3  (dt 20806.4, 2dt 20818.8)  pure-g2 tail=2450.2  tail-corr=23244.056  [opt 9s + dmc 1308s]
+[Tue Jun 30 11:53:58 AM EDT 2026] paper -> solid_x256_N224
+  step 0/30000 E/N=22138 pop=1573
+  step 10000/30000 E/N=21381.5 pop=1681
+  step 20000/30000 E/N=21413.1 pop=1362
+  step 0/30000 E/N=22078.8 pop=1733
+  step 10000/30000 E/N=21436.5 pop=1487
+  step 20000/30000 E/N=21440.1 pop=1701
+solid_x256_N224: E/N(dt->0)=21382.524 +/- 1.4  (dt 21408.5, 2dt 21434.4)  pure-g2 tail=1753.5  tail-corr=23136.064  [opt 9s + dmc 4488s]
+[Tue Jun 30 01:08:57 PM EDT 2026] paper -> solid_x256_N288
+  step 0/30000 E/N=22355.5 pop=1591
+  step 10000/30000 E/N=21597.6 pop=1531
+  step 20000/30000 E/N=21573.5 pop=1706
+  step 0/30000 E/N=22305.7 pop=1760
+  step 10000/30000 E/N=21635.6 pop=1416
+  step 20000/30000 E/N=21643.2 pop=1236
+solid_x256_N288: E/N(dt->0)=21572.351 +/- 1.3  (dt 21602.6, 2dt 21632.9)  pure-g2 tail=1531.6  tail-corr=23103.921  [opt 9s + dmc 7419s]
+[Tue Jun 30 03:12:45 PM EDT 2026] paper -> gas_x320_N64
+  step 0/30000 E/N=27231.1 pop=1530
+  step 10000/30000 E/N=27670.5 pop=1399
+  step 20000/30000 E/N=27641.7 pop=1543
+  step 0/30000 E/N=27246.3 pop=1503
+  step 10000/30000 E/N=27664.6 pop=1351
+  step 20000/30000 E/N=27647.6 pop=1652
+gas_x320_N64: E/N(dt->0)=27622.277 +/- 1.8  (dt 27639.5, 2dt 27656.7)  pure-g2 tail=4526.1  tail-corr=32148.372  [opt 11s + dmc 414s]
+[Tue Jun 30 03:19:51 PM EDT 2026] paper -> gas_x320_N144
+  step 0/30000 E/N=28636.6 pop=1530
+  step 10000/30000 E/N=29031.7 pop=1421
+  step 20000/30000 E/N=29040.4 pop=1361
+  step 0/30000 E/N=28645.2 pop=1505
+  step 10000/30000 E/N=29007.2 pop=1903
+  step 20000/30000 E/N=29045.2 pop=1602
+gas_x320_N144: E/N(dt->0)=28993.761 +/- 2.8  (dt 29016.5, 2dt 29039.3)  pure-g2 tail=3012.6  tail-corr=32006.327  [opt 11s + dmc 1866s]
+[Tue Jun 30 03:51:09 PM EDT 2026] paper -> gas_x320_N256
+  step 0/30000 E/N=29311.4 pop=1525
+  step 10000/30000 E/N=29736.1 pop=1543
+  step 20000/30000 E/N=29765.6 pop=1469
+  step 0/30000 E/N=29317.5 pop=1516
+  step 10000/30000 E/N=29769.3 pop=1347
+  step 20000/30000 E/N=29769.3 pop=1319
+gas_x320_N256: E/N(dt->0)=29695.747 +/- 3.1  (dt 29719.6, 2dt 29743.5)  pure-g2 tail=2259.4  tail-corr=31955.124  [opt 11s + dmc 5780s]
+[Tue Jun 30 05:27:40 PM EDT 2026] paper -> gas_x320_N400
+  step 0/30000 E/N=29717.8 pop=1537
+  step 10000/30000 E/N=30141.1 pop=1439
+  step 20000/30000 E/N=30092.6 pop=1937

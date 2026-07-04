@@ -1,0 +1,123 @@
+[Mon Jun 29 06:53:06 PM EDT 2026] ewald worker 1 on a1124u11n01.mghpcc.ycrc.yale.edu
+NVIDIA H200
+[Mon Jun 29 06:53:06 PM EDT 2026] ewald -> gas_x200_N64
+  step 0/20000 E/N=15819.2 ess=1021
+  step 8000/20000 E/N=16060.8 ess=1004
+  step 16000/20000 E/N=16018.6 ess=1002
+gas_x200_N64: E/N(Ewald,no tail)=16037.333 +/- 0.6  [opt 11s + dmc 162s]
+[Mon Jun 29 06:56:02 PM EDT 2026] ewald -> gas_x200_N144
+  step 0/20000 E/N=15843 ess=1021
+  step 8000/20000 E/N=16064.9 ess=1008
+  step 16000/20000 E/N=16061.6 ess=1003
+gas_x200_N144: E/N(Ewald,no tail)=16052.376 +/- 0.79  [opt 11s + dmc 728s]
+[Mon Jun 29 07:08:22 PM EDT 2026] ewald -> gas_x200_N256
+  step 0/20000 E/N=15839.7 ess=1021
+  step 8000/20000 E/N=16052.1 ess=1008
+  step 16000/20000 E/N=16033.8 ess=1009
+gas_x200_N256: E/N(Ewald,no tail)=16065.979 +/- 0.85  [opt 11s + dmc 2245s]
+[Mon Jun 29 07:45:59 PM EDT 2026] ewald -> solid_x200_N56
+  step 0/20000 E/N=16592.6 ess=1010
+  step 8000/20000 E/N=15991.2 ess=968
+  step 16000/20000 E/N=15998.2 ess=973
+solid_x200_N56: E/N(Ewald,no tail)=15988.737 +/- 1  [opt 9s + dmc 128s]
+[Mon Jun 29 07:48:17 PM EDT 2026] ewald -> solid_x200_N120
+  step 0/20000 E/N=16698.9 ess=1009
+  step 8000/20000 E/N=16008.3 ess=957
+  step 16000/20000 E/N=16041.2 ess=974
+solid_x200_N120: E/N(Ewald,no tail)=16035.831 +/- 1.1  [opt 9s + dmc 514s]
+[Mon Jun 29 07:57:01 PM EDT 2026] ewald -> solid_x200_N224
+  step 0/20000 E/N=16706.9 ess=1008
+  step 8000/20000 E/N=16071.2 ess=984
+  step 16000/20000 E/N=16085.2 ess=977
+solid_x200_N224: E/N(Ewald,no tail)=16065.709 +/- 1.1  [opt 9s + dmc 1719s]
+[Mon Jun 29 08:25:50 PM EDT 2026] ewald -> gas_x256_N64
+  step 0/20000 E/N=22632.1 ess=1021
+  step 8000/20000 E/N=22925.6 ess=1002
+  step 16000/20000 E/N=22973.2 ess=1009
+gas_x256_N64: E/N(Ewald,no tail)=22927.104 +/- 0.97  [opt 11s + dmc 161s]
+[Mon Jun 29 08:28:42 PM EDT 2026] ewald -> gas_x256_N144
+  step 0/20000 E/N=22665.1 ess=1021
+  step 8000/20000 E/N=22938 ess=1008
+  step 16000/20000 E/N=22926.1 ess=1008
+gas_x256_N144: E/N(Ewald,no tail)=22950.195 +/- 1.3  [opt 11s + dmc 727s]
+[Mon Jun 29 08:41:02 PM EDT 2026] ewald -> gas_x256_N256
+  step 0/20000 E/N=22660 ess=1021
+  step 8000/20000 E/N=22959.2 ess=1009
+  step 16000/20000 E/N=22923.4 ess=1010
+gas_x256_N256: E/N(Ewald,no tail)=22969.958 +/- 1.4  [opt 11s + dmc 2244s]
+[Mon Jun 29 09:18:39 PM EDT 2026] ewald -> solid_x256_N56
+  step 0/20000 E/N=23554.8 ess=1011
+  step 8000/20000 E/N=22878.6 ess=983
+  step 16000/20000 E/N=22832.1 ess=982
+solid_x256_N56: E/N(Ewald,no tail)=22847.737 +/- 1.5  [opt 9s + dmc 128s]
+[Mon Jun 29 09:20:57 PM EDT 2026] ewald -> solid_x256_N120
+  step 0/20000 E/N=23678.6 ess=1010
+  step 8000/20000 E/N=22905.5 ess=985
+  step 16000/20000 E/N=22870.8 ess=978
+solid_x256_N120: E/N(Ewald,no tail)=22901.879 +/- 1.3  [opt 9s + dmc 513s]
+[Mon Jun 29 09:29:40 PM EDT 2026] ewald -> solid_x256_N224
+  step 0/20000 E/N=23687.6 ess=1010
+  step 8000/20000 E/N=22935.9 ess=986
+  step 16000/20000 E/N=22937.8 ess=990
+solid_x256_N224: E/N(Ewald,no tail)=22941.053 +/- 1.3  [opt 9s + dmc 1719s]
+[Mon Jun 29 09:58:29 PM EDT 2026] ewald -> gas_x320_N64
+  step 0/20000 E/N=31301.5 ess=1021
+  step 8000/20000 E/N=31675.5 ess=1008
+  step 16000/20000 E/N=31670.3 ess=1008
+gas_x320_N64: E/N(Ewald,no tail)=31687.141 +/- 1.4  [opt 11s + dmc 161s]
+[Mon Jun 29 10:01:22 PM EDT 2026] ewald -> gas_x320_N144
+  step 0/20000 E/N=31344.6 ess=1021
+  step 8000/20000 E/N=31739.6 ess=1011
+  step 16000/20000 E/N=31745.4 ess=1009
+gas_x320_N144: E/N(Ewald,no tail)=31719.365 +/- 1.6  [opt 11s + dmc 728s]
+[Mon Jun 29 10:13:42 PM EDT 2026] ewald -> gas_x320_N256
+  step 0/20000 E/N=31338.8 ess=1021
+  step 8000/20000 E/N=31739.6 ess=1011
+  step 16000/20000 E/N=31710 ess=1011
+gas_x320_N256: E/N(Ewald,no tail)=31747.978 +/- 1.8  [opt 11s + dmc 2244s]
+[Mon Jun 29 10:51:18 PM EDT 2026] ewald -> solid_x320_N56
+  step 0/20000 E/N=32364.3 ess=1013
+  step 8000/20000 E/N=31571.5 ess=991
+  step 16000/20000 E/N=31594.5 ess=995
+solid_x320_N56: E/N(Ewald,no tail)=31565.581 +/- 1.9  [opt 9s + dmc 128s]
+[Mon Jun 29 10:53:35 PM EDT 2026] ewald -> solid_x320_N120
+  step 0/20000 E/N=32518.9 ess=1012
+  step 8000/20000 E/N=31641.5 ess=993
+  step 16000/20000 E/N=31646.7 ess=994
+solid_x320_N120: E/N(Ewald,no tail)=31626.585 +/- 2  [opt 9s + dmc 513s]
+[Mon Jun 29 11:02:18 PM EDT 2026] ewald -> solid_x320_N224
+  step 0/20000 E/N=32522 ess=1011
+  step 8000/20000 E/N=31664.3 ess=992
+  step 16000/20000 E/N=31686.3 ess=992
+solid_x320_N224: E/N(Ewald,no tail)=31670.532 +/- 1.8  [opt 9s + dmc 1719s]
+[Mon Jun 29 11:31:07 PM EDT 2026] ewald -> gas_x400_N64
+  step 0/20000 E/N=43274.5 ess=1021
+  step 8000/20000 E/N=43852.4 ess=1012
+  step 16000/20000 E/N=43875.4 ess=1011
+gas_x400_N64: E/N(Ewald,no tail)=43815.872 +/- 2.1  [opt 11s + dmc 161s]
+[Mon Jun 29 11:34:00 PM EDT 2026] ewald -> gas_x400_N144
+  step 0/20000 E/N=43341.5 ess=1021
+  step 8000/20000 E/N=43854.2 ess=1012
+  step 16000/20000 E/N=43930.3 ess=1012
+gas_x400_N144: E/N(Ewald,no tail)=43861.781 +/- 2.1  [opt 11s + dmc 727s]
+[Mon Jun 29 11:46:18 PM EDT 2026] ewald -> gas_x400_N256
+  step 0/20000 E/N=43330.1 ess=1021
+  step 8000/20000 E/N=43934 ess=1011
+  step 16000/20000 E/N=43877.2 ess=1011
+gas_x400_N256: E/N(Ewald,no tail)=43900.942 +/- 2.9  [opt 11s + dmc 2243s]
+[Tue Jun 30 12:23:53 AM EDT 2026] ewald -> solid_x400_N56
+  step 0/20000 E/N=44514.4 ess=1014
+  step 8000/20000 E/N=43660.2 ess=996
+  step 16000/20000 E/N=43679.9 ess=995
+solid_x400_N56: E/N(Ewald,no tail)=43635.388 +/- 2.2  [opt 9s + dmc 128s]
+[Tue Jun 30 12:26:11 AM EDT 2026] ewald -> solid_x400_N120
+  step 0/20000 E/N=44707.4 ess=1013
+  step 8000/20000 E/N=43627.8 ess=993
+  step 16000/20000 E/N=43711.6 ess=998
+solid_x400_N120: E/N(Ewald,no tail)=43702.369 +/- 2.6  [opt 9s + dmc 513s]
+[Tue Jun 30 12:34:54 AM EDT 2026] ewald -> solid_x400_N224
+  step 0/20000 E/N=44703.8 ess=1013
+  step 8000/20000 E/N=43751.6 ess=997
+  step 16000/20000 E/N=43787.1 ess=1000
+solid_x400_N224: E/N(Ewald,no tail)=43758.398 +/- 2.2  [opt 9s + dmc 1719s]
+[Tue Jun 30 01:03:43 AM EDT 2026] ewald worker 1 done
